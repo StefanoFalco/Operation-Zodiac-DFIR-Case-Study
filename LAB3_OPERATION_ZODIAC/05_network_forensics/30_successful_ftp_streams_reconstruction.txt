@@ -1,0 +1,68 @@
+============================================================
+TCP STREAM 65609
+============================================================
+frame.number|frame.time|ip.src|tcp.srcport|ip.dst|tcp.dstport|ftp.request.command|ftp.request.arg|ftp.response.code|ftp.response.arg|_ws.col.info
+133694|Feb 23, 2026 23:27:12.931663000 GMT|192.168.1.92|21|192.168.1.90|48740|||220|(vsFTPd 3.0.5)|Response: 220 (vsFTPd 3.0.5)
+133720|Feb 23, 2026 23:27:13.373521000 GMT|192.168.1.90|48740|192.168.1.92|21|USER|alice|||Request: USER alice
+133722|Feb 23, 2026 23:27:13.379275000 GMT|192.168.1.92|21|192.168.1.90|48740|||331|Please specify the password.|Response: 331 Please specify the password.
+133728|Feb 23, 2026 23:27:13.483747000 GMT|192.168.1.90|48740|192.168.1.92|21|PASS|qwerty|||Request: PASS qwerty
+133742|Feb 23, 2026 23:27:17.808721000 GMT|192.168.1.92|21|192.168.1.90|48740|||530|Login incorrect.|Response: 530 Login incorrect.
+133750|Feb 23, 2026 23:27:17.940304000 GMT|192.168.1.90|48740|192.168.1.92|21|USER|alice|||Request: USER alice
+133752|Feb 23, 2026 23:27:17.941791000 GMT|192.168.1.92|21|192.168.1.90|48740|||331|Please specify the password.|Response: 331 Please specify the password.
+133759|Feb 23, 2026 23:27:18.082583000 GMT|192.168.1.90|48740|192.168.1.92|21|PASS|CTF{FTP_S3nd_P141nt3xt_Cr3ds}|||Request: PASS CTF{FTP_S3nd_P141nt3xt_Cr3ds}
+133764|Feb 23, 2026 23:27:18.322837000 GMT|192.168.1.92|21|192.168.1.90|48740|||230|Login successful.|Response: 230 Login successful.
+
+============================================================
+TCP STREAM 65622
+============================================================
+frame.number|frame.time|ip.src|tcp.srcport|ip.dst|tcp.dstport|ftp.request.command|ftp.request.arg|ftp.response.code|ftp.response.arg|_ws.col.info
+134152|Feb 23, 2026 23:28:23.019188000 GMT|192.168.1.92|21|192.168.1.90|51378|||220|(vsFTPd 3.0.5)|Response: 220 (vsFTPd 3.0.5)
+134154|Feb 23, 2026 23:28:24.656420000 GMT|192.168.1.90|51378|192.168.1.92|21|USER|alice|||Request: USER alice
+134156|Feb 23, 2026 23:28:24.658982000 GMT|192.168.1.92|21|192.168.1.90|51378|||331|Please specify the password.|Response: 331 Please specify the password.
+134158|Feb 23, 2026 23:28:32.325134000 GMT|192.168.1.90|51378|192.168.1.92|21|PASS|CTF{FTP_S3nd_P141nt3xt_Cr3ds}|||Request: PASS CTF{FTP_S3nd_P141nt3xt_Cr3ds}
+134159|Feb 23, 2026 23:28:32.442360000 GMT|192.168.1.92|21|192.168.1.90|51378|||230|Login successful.|Response: 230 Login successful.
+134161|Feb 23, 2026 23:28:32.443639000 GMT|192.168.1.90|51378|192.168.1.92|21|SYST||||Request: SYST
+134162|Feb 23, 2026 23:28:32.445723000 GMT|192.168.1.92|21|192.168.1.90|51378|||215|UNIX Type: L8|Response: 215 UNIX Type: L8
+134163|Feb 23, 2026 23:28:32.446559000 GMT|192.168.1.90|51378|192.168.1.92|21|FEAT||||Request: FEAT
+134164|Feb 23, 2026 23:28:32.448517000 GMT|192.168.1.92|21|192.168.1.90|51378|||211|Features:|Response: 211-Features:
+134165|Feb 23, 2026 23:28:32.449781000 GMT|192.168.1.92|21|192.168.1.90|51378|||| EPRT|Response:  EPRT
+134167|Feb 23, 2026 23:28:32.452185000 GMT|192.168.1.92|21|192.168.1.90|51378|||| EPSV|Response:  EPSV
+134168|Feb 23, 2026 23:28:32.453831000 GMT|192.168.1.92|21|192.168.1.90|51378|||| MDTM|Response:  MDTM
+134170|Feb 23, 2026 23:28:32.455591000 GMT|192.168.1.92|21|192.168.1.90|51378|||| PASV|Response:  PASV
+134171|Feb 23, 2026 23:28:32.456837000 GMT|192.168.1.92|21|192.168.1.90|51378|||| REST STREAM|Response:  REST STREAM
+134173|Feb 23, 2026 23:28:32.459555000 GMT|192.168.1.92|21|192.168.1.90|51378|||| SIZE|Response:  SIZE
+134174|Feb 23, 2026 23:28:32.460754000 GMT|192.168.1.92|21|192.168.1.90|51378|||| TVFS|Response:  TVFS
+134176|Feb 23, 2026 23:28:32.463008000 GMT|192.168.1.92|21|192.168.1.90|51378|||211|End|Response: 211 End
+134178|Feb 23, 2026 23:28:41.146374000 GMT|192.168.1.90|51378|192.168.1.92|21|EPSV||||Request: EPSV
+134179|Feb 23, 2026 23:28:41.151887000 GMT|192.168.1.92|21|192.168.1.90|51378|||229|Entering Extended Passive Mode (|||42637|)|Response: 229 Entering Extended Passive Mode (|||42637|)
+134184|Feb 23, 2026 23:28:41.154552000 GMT|192.168.1.90|51378|192.168.1.92|21|LIST|-la|||Request: LIST -la
+134185|Feb 23, 2026 23:28:41.162159000 GMT|192.168.1.92|21|192.168.1.90|51378|||150|Here comes the directory listing.|Response: 150 Here comes the directory listing.
+134191|Feb 23, 2026 23:28:41.169027000 GMT|192.168.1.92|21|192.168.1.90|51378|||226|Directory send OK.|Response: 226 Directory send OK.
+134193|Feb 23, 2026 23:28:46.349268000 GMT|192.168.1.90|51378|192.168.1.92|21|EPSV||||Request: EPSV
+134194|Feb 23, 2026 23:28:46.355189000 GMT|192.168.1.92|21|192.168.1.90|51378|||229|Entering Extended Passive Mode (|||63582|)|Response: 229 Entering Extended Passive Mode (|||63582|)
+134198|Feb 23, 2026 23:28:46.357203000 GMT|192.168.1.90|51378|192.168.1.92|21|NLST||||Request: NLST
+134199|Feb 23, 2026 23:28:46.365354000 GMT|192.168.1.92|21|192.168.1.90|51378|||150|Here comes the directory listing.|Response: 150 Here comes the directory listing.
+134205|Feb 23, 2026 23:28:46.374823000 GMT|192.168.1.92|21|192.168.1.90|51378|||226|Directory send OK.|Response: 226 Directory send OK.
+134207|Feb 23, 2026 23:28:56.964173000 GMT|192.168.1.90|51378|192.168.1.92|21|TYPE|I|||Request: TYPE I
+134208|Feb 23, 2026 23:28:56.965931000 GMT|192.168.1.92|21|192.168.1.90|51378|||200|Switching to Binary mode.|Response: 200 Switching to Binary mode.
+134209|Feb 23, 2026 23:28:56.966224000 GMT|192.168.1.90|51378|192.168.1.92|21|SIZE|id_rsa_backup|||Request: SIZE id_rsa_backup
+134210|Feb 23, 2026 23:28:56.970203000 GMT|192.168.1.92|21|192.168.1.90|51378|||213|1823|Response: 213 1823
+134211|Feb 23, 2026 23:28:56.970364000 GMT|192.168.1.90|51378|192.168.1.92|21|EPSV||||Request: EPSV
+134212|Feb 23, 2026 23:28:56.972004000 GMT|192.168.1.92|21|192.168.1.90|51378|||229|Entering Extended Passive Mode (|||41147|)|Response: 229 Entering Extended Passive Mode (|||41147|)
+134216|Feb 23, 2026 23:28:56.973479000 GMT|192.168.1.90|51378|192.168.1.92|21|RETR|id_rsa_backup|||Request: RETR id_rsa_backup
+134217|Feb 23, 2026 23:28:56.981672000 GMT|192.168.1.92|21|192.168.1.90|51378|||150|Opening BINARY mode data connection for id_rsa_backup (1823 bytes).|Response: 150 Opening BINARY mode data connection for id_rsa_backup (1823 bytes).
+134223|Feb 23, 2026 23:28:56.991747000 GMT|192.168.1.92|21|192.168.1.90|51378|||226|Transfer complete.|Response: 226 Transfer complete.
+134225|Feb 23, 2026 23:28:56.992094000 GMT|192.168.1.90|51378|192.168.1.92|21|MDTM|id_rsa_backup|||Request: MDTM id_rsa_backup
+134226|Feb 23, 2026 23:28:56.995848000 GMT|192.168.1.92|21|192.168.1.90|51378|||213|20260222005841|Response: 213 20260222005841
+134228|Feb 23, 2026 23:29:06.722287000 GMT|192.168.1.90|51378|192.168.1.92|21|SIZE|flag2.txt|||Request: SIZE flag2.txt
+134229|Feb 23, 2026 23:29:06.723954000 GMT|192.168.1.92|21|192.168.1.90|51378|||213|32|Response: 213 32
+134231|Feb 23, 2026 23:29:06.724344000 GMT|192.168.1.90|51378|192.168.1.92|21|EPSV||||Request: EPSV
+134232|Feb 23, 2026 23:29:06.727668000 GMT|192.168.1.92|21|192.168.1.90|51378|||229|Entering Extended Passive Mode (|||27425|)|Response: 229 Entering Extended Passive Mode (|||27425|)
+134236|Feb 23, 2026 23:29:06.732888000 GMT|192.168.1.90|51378|192.168.1.92|21|RETR|flag2.txt|||Request: RETR flag2.txt
+134237|Feb 23, 2026 23:29:06.735224000 GMT|192.168.1.92|21|192.168.1.90|51378|||150|Opening BINARY mode data connection for flag2.txt (32 bytes).|Response: 150 Opening BINARY mode data connection for flag2.txt (32 bytes).
+134243|Feb 23, 2026 23:29:06.743084000 GMT|192.168.1.92|21|192.168.1.90|51378|||226|Transfer complete.|Response: 226 Transfer complete.
+134245|Feb 23, 2026 23:29:06.745378000 GMT|192.168.1.90|51378|192.168.1.92|21|MDTM|flag2.txt|||Request: MDTM flag2.txt
+134246|Feb 23, 2026 23:29:06.747054000 GMT|192.168.1.92|21|192.168.1.90|51378|||213|20260222123644|Response: 213 20260222123644
+134248|Feb 23, 2026 23:29:10.500300000 GMT|192.168.1.90|51378|192.168.1.92|21|QUIT||||Request: QUIT
+134249|Feb 23, 2026 23:29:10.503396000 GMT|192.168.1.92|21|192.168.1.90|51378|||221|Goodbye.|Response: 221 Goodbye.
+

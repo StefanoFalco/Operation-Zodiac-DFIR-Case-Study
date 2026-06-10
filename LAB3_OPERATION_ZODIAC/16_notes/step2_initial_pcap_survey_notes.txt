@@ -1,0 +1,28 @@
+STEP 2 - Initial PCAP Survey Notes
+
+Purpose:
+Perform an initial non-invasive survey of network.pcap using tshark/Wireshark.
+
+Evidence used:
+- Working copy: 02_working_copies/network.pcap
+
+Generated outputs:
+- 00_capinfos_network_pcap.txt
+- 01_protocol_hierarchy.txt
+- 02_ip_endpoints.txt
+- 03_tcp_conversations.txt
+- 04_udp_conversations.txt
+- 05_unique_ip_addresses_counted.txt
+- 06_first_30_packets_summary.tsv
+- 10_ftp_commands_responses.tsv
+- 11_http_requests.tsv
+- 12_ssh_first_packets.tsv
+
+Preliminary interpretation to complete after review:
+- Identify all observed IP addresses.
+- Identify likely victim and likely attacker based on traffic direction and service exposure.
+- Identify relevant protocols: FTP, SSH, HTTP and any background LAN traffic.
+- Identify approximate capture start and end time from capinfos.
+- Identify anomalous traffic patterns, especially repeated FTP authentication attempts.
+
+No malware was executed during this phase.

@@ -1,0 +1,51 @@
+2fb72360f5217822e37de3e63af58e8f18478272:README.md:2:Private framework for remote system monitoring and target coordination. Work in Progress.
+2fb72360f5217822e37de3e63af58e8f18478272:assets/css/theme.css:70:@keyframes scanroll {
+2fb72360f5217822e37de3e63af58e8f18478272:assets/css/theme.css:114:@keyframes frameFlicker {
+2fb72360f5217822e37de3e63af58e8f18478272:assets/css/theme.css:157:@keyframes alertPulse {
+2fb72360f5217822e37de3e63af58e8f18478272:assets/css/theme.css:180:input[type="password"],
+2fb72360f5217822e37de3e63af58e8f18478272:assets/css/theme.css:217:@keyframes blink {
+2fb72360f5217822e37de3e63af58e8f18478272:assets/css/theme.css:274:  content: attr(data-text);
+2fb72360f5217822e37de3e63af58e8f18478272:assets/css/theme.css:282:@keyframes glitch {
+2fb72360f5217822e37de3e63af58e8f18478272:assets/css/theme.css:353:@keyframes statusPulse {
+2fb72360f5217822e37de3e63af58e8f18478272:assets/js/auth-core.js:1:// Validates the input against system-data.js
+2fb72360f5217822e37de3e63af58e8f18478272:assets/js/auth-core.js:4:    const inputKey = document.getElementById('key_field').value;
+2fb72360f5217822e37de3e63af58e8f18478272:assets/js/auth-core.js:9:    if (inputID === MASTER_CONFIG.operator_id && inputKey === MASTER_CONFIG.security_key) {
+2fb72360f5217822e37de3e63af58e8f18478272:assets/js/system-data.js:11:// Encoded system identity block — do not edit
+2fb72360f5217822e37de3e63af58e8f18478272:assets/js/system-data.js:19:const RECOVERY_PHRASE = "the_zodiac_is_watching";
+2fb72360f5217822e37de3e63af58e8f18478272:index.html:44:                <label class="field-label" for="key_field">// Security Key</label>
+2fb72360f5217822e37de3e63af58e8f18478272:index.html:47:                    <input type="password" id="key_field" placeholder="••••••••••••" autocomplete="off">
+2fb72360f5217822e37de3e63af58e8f18478272:index.html:51:            <button onclick="validateAccess()" data-text="INITIATE LOGIN">
+2fb72360f5217822e37de3e63af58e8f18478272:index.html:69:    <script src="assets/js/system-data.js"></script>
+2fb72360f5217822e37de3e63af58e8f18478272:index.html:70:    <script src="assets/js/auth-core.js"></script>
+2fb72360f5217822e37de3e63af58e8f18478272:portal.html:89:    <script src="assets/js/system-data.js"></script>
+2fb72360f5217822e37de3e63af58e8f18478272:portal.html:90:    <script src="assets/js/auth-core.js"></script>
+5b75edabdaec7d392cd64965ceb956684b6bfd10:README.md:2:Private framework for remote system monitoring and target coordination. Work in Progress.
+5b75edabdaec7d392cd64965ceb956684b6bfd10:assets/css/theme.css:70:@keyframes scanroll {
+5b75edabdaec7d392cd64965ceb956684b6bfd10:assets/css/theme.css:114:@keyframes frameFlicker {
+5b75edabdaec7d392cd64965ceb956684b6bfd10:assets/css/theme.css:157:@keyframes alertPulse {
+5b75edabdaec7d392cd64965ceb956684b6bfd10:assets/css/theme.css:180:input[type="password"],
+5b75edabdaec7d392cd64965ceb956684b6bfd10:assets/css/theme.css:217:@keyframes blink {
+5b75edabdaec7d392cd64965ceb956684b6bfd10:assets/css/theme.css:274:  content: attr(data-text);
+5b75edabdaec7d392cd64965ceb956684b6bfd10:assets/css/theme.css:282:@keyframes glitch {
+5b75edabdaec7d392cd64965ceb956684b6bfd10:assets/css/theme.css:353:@keyframes statusPulse {
+5b75edabdaec7d392cd64965ceb956684b6bfd10:assets/js/auth-core.js:1:// Validates the input against system-data.js
+5b75edabdaec7d392cd64965ceb956684b6bfd10:assets/js/auth-core.js:4:    const inputKey = document.getElementById('key_field').value;
+5b75edabdaec7d392cd64965ceb956684b6bfd10:assets/js/auth-core.js:9:    if (inputID === MASTER_CONFIG.operator_id && inputKey === MASTER_CONFIG.security_key) {
+5b75edabdaec7d392cd64965ceb956684b6bfd10:assets/js/system-data.js:11:// Encoded system identity block — do not edit
+5b75edabdaec7d392cd64965ceb956684b6bfd10:assets/js/system-data.js:18:const RECOVERY_PHRASE = "the_zodiac_is_watching";
+5b75edabdaec7d392cd64965ceb956684b6bfd10:index.html:44:                <label class="field-label" for="key_field">// Security Key</label>
+5b75edabdaec7d392cd64965ceb956684b6bfd10:index.html:47:                    <input type="password" id="key_field" placeholder="••••••••••••" autocomplete="off">
+5b75edabdaec7d392cd64965ceb956684b6bfd10:index.html:51:            <button onclick="validateAccess()" data-text="INITIATE LOGIN">
+5b75edabdaec7d392cd64965ceb956684b6bfd10:index.html:69:    <script src="assets/js/system-data.js"></script>
+5b75edabdaec7d392cd64965ceb956684b6bfd10:index.html:70:    <script src="assets/js/auth-core.js"></script>
+5b75edabdaec7d392cd64965ceb956684b6bfd10:portal.html:89:    <script src="assets/js/system-data.js"></script>
+5b75edabdaec7d392cd64965ceb956684b6bfd10:portal.html:90:    <script src="assets/js/auth-core.js"></script>
+43ef2e4f4c24e75de8371b386b4c7df1f6820b5e:README.md:2:Private framework for remote system monitoring and target coordination. Work in Progress.
+43ef2e4f4c24e75de8371b386b4c7df1f6820b5e:index.html:44:                <label class="field-label" for="key_field">// Security Key</label>
+43ef2e4f4c24e75de8371b386b4c7df1f6820b5e:index.html:47:                    <input type="password" id="key_field" placeholder="••••••••••••" autocomplete="off">
+43ef2e4f4c24e75de8371b386b4c7df1f6820b5e:index.html:51:            <button onclick="validateAccess()" data-text="INITIATE LOGIN">
+43ef2e4f4c24e75de8371b386b4c7df1f6820b5e:index.html:69:    <script src="assets/js/system-data.js"></script>
+43ef2e4f4c24e75de8371b386b4c7df1f6820b5e:index.html:70:    <script src="assets/js/auth-core.js"></script>
+43ef2e4f4c24e75de8371b386b4c7df1f6820b5e:portal.html:89:    <script src="assets/js/system-data.js"></script>
+43ef2e4f4c24e75de8371b386b4c7df1f6820b5e:portal.html:90:    <script src="assets/js/auth-core.js"></script>
+897e6f552cfc9a9d4e60924b1b6569f1d6420831:README.md:2:Private framework for remote system monitoring and target coordination. Work in Progress.

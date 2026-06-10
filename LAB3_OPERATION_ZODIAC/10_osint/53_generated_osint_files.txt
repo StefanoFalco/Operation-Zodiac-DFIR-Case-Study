@@ -1,0 +1,4 @@
+/mnt/host_work/LAB3_OPERATION_ZODIAC/10_osint/maigret/Zero-Day-Zodiac/report_Zero-Day-Zodiac.csv
+/mnt/host_work/LAB3_OPERATION_ZODIAC/10_osint/maigret/Zero-Day-Zodiac/report_Zero-Day-Zodiac_plain.html
+/mnt/host_work/LAB3_OPERATION_ZODIAC/10_osint/sherlock/Zero-Day-Zodiac/Zero-Day-Zodiac_sherlock_output.txt
+/mnt/host_work/LAB3_OPERATION_ZODIAC/10_osint/sherlock/Zero-Day-Zodiac/Zero-Day-Zodiac_sherlock_run.log

@@ -1,0 +1,34 @@
+STEP 9 - Static Reverse Engineering Notes
+
+Purpose:
+Reconstruct the ransomware behaviour through static reverse engineering without executing the binary.
+
+Evidence used:
+- Local static malware copy: ~/LAB3_MALWARE_STATIC/ransomware_static_copy_local
+- objdump disassembly
+- rodata dump
+- strings output
+- readelf/objdump import information
+
+Method:
+1. Generate full Intel-syntax disassembly.
+2. Extract PLT/import callsites for libc functions.
+3. Identify xrefs to important strings.
+4. Focus on file-processing calls: fopen, fread, fwrite, fseek, ftell, rewind, malloc, free.
+5. Search for transformation instructions such as xor and arithmetic operations.
+
+Current interpretation:
+- The binary starts by printing a malware-start message.
+- It reads the USER environment variable.
+- It builds a find command targeting /home/<USER>, or falls back to find . .
+- It executes find through popen.
+- It reads file paths using fgets.
+- It likely removes newline characters using strcspn.
+- It appears to skip files whose path contains the string ransomware.
+- It opens files and processes their content using fread/fwrite.
+- Further analysis is required to confirm whether the transformation is XOR-based and whether a hardcoded key/passphrase is present.
+
+Safety:
+- No dynamic execution was performed.
+- ldd was not used.
+- The binary remains non-executable in the local analysis copy.

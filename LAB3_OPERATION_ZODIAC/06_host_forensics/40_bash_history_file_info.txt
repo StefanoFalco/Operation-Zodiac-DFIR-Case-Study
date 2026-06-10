@@ -1,0 +1,1 @@
+/mnt/host_work/LAB3_OPERATION_ZODIAC/02_working_copies/bash_history.copy: data

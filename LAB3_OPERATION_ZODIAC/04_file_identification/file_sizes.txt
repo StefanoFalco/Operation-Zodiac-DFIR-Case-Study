@@ -1,0 +1,6 @@
+1,0K	bash_history.copy
+16K	ransomware
+36K	syslog
+52K	auth.log
+864K	ransome.jpg
+13M	network.pcap

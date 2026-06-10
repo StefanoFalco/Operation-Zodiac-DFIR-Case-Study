@@ -1,0 +1,10 @@
+commit 5b75edabdaec7d392cd64965ceb956684b6bfd10
+Author:     Zero-Day-Zodiac <zerodayzodiac@libero.it>
+AuthorDate: 2026-02-23 17:26:52 +0100
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-02-23 17:26:52 +0100
+
+    Added css and js for authentication
+
+ assets/js/auth-core.js | 33 +++++++++++++++++++++++++++++++++
+ 1 file changed, 33 insertions(+)

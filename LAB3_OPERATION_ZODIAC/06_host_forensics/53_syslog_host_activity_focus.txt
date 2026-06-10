@@ -1,0 +1,180 @@
+2:2026-02-23T18:20:13.046438-05:00 osboxes systemd[1]: Starting sysstat-collect.service - system activity accounting tool...
+3:2026-02-23T18:20:13.165009-05:00 osboxes systemd[1]: sysstat-collect.service: Deactivated successfully.
+4:2026-02-23T18:20:13.169145-05:00 osboxes systemd[1]: Finished sysstat-collect.service - system activity accounting tool.
+8:2026-02-23T18:20:52.272019-05:00 osboxes dbus-daemon[1025]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' unit='dbus-org.freedesktop.nm-dispatcher.service' requested by ':1.13' (uid=0 pid=1133 comm="/usr/sbin/NetworkManager --no-daemon" label="unconfined")
+9:2026-02-23T18:20:52.297893-05:00 osboxes systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service...
+11:2026-02-23T18:20:52.381269-05:00 osboxes systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+12:2026-02-23T18:21:02.462060-05:00 osboxes systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+13:2026-02-23T18:23:10.571056-05:00 osboxes systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+14:2026-02-23T18:23:10.995868-05:00 osboxes systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+15:2026-02-23T18:23:52.132880-05:00 osboxes systemd[1]: Starting apt-daily-upgrade.service - Daily apt upgrade and clean activities...
+26:2026-02-23T18:25:52.995676-05:00 osboxes dbus-daemon[1025]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' unit='dbus-org.freedesktop.nm-dispatcher.service' requested by ':1.13' (uid=0 pid=1133 comm="/usr/sbin/NetworkManager --no-daemon" label="unconfined")
+27:2026-02-23T18:25:53.023630-05:00 osboxes systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service...
+29:2026-02-23T18:25:53.115561-05:00 osboxes systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+30:2026-02-23T18:26:03.955518-05:00 osboxes systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+31:2026-02-23T18:27:45.942683-05:00 osboxes apt.systemd.daily[4289]: The URI http://security.ubuntu.com/ubuntu/pool/main/d/dpkg/dpkg_1.22.18ubuntu2.2_amd64.deb failed to download, aborting
+32:2026-02-23T18:27:46.478551-05:00 osboxes systemd[1]: apt-daily-upgrade.service: Deactivated successfully.
+33:2026-02-23T18:27:46.481570-05:00 osboxes systemd[1]: Finished apt-daily-upgrade.service - Daily apt upgrade and clean activities.
+34:2026-02-23T18:27:46.486397-05:00 osboxes systemd[1]: apt-daily-upgrade.service: Consumed 3min 42.898s CPU time, 58.8M memory peak.
+35:2026-02-23T18:29:39.925278-05:00 osboxes systemd[1]: Created slice user-1001.slice - User Slice of UID 1001.
+36:2026-02-23T18:29:39.934395-05:00 osboxes systemd[1]: Starting user-runtime-dir@1001.service - User Runtime Directory /run/user/1001...
+37:2026-02-23T18:29:39.954308-05:00 osboxes snapd-desktop-i[3175]: Detected new session 11 at /org/freedesktop/login1/session/_311
+38:2026-02-23T18:29:40.037114-05:00 osboxes systemd[1]: Finished user-runtime-dir@1001.service - User Runtime Directory /run/user/1001.
+39:2026-02-23T18:29:40.051220-05:00 osboxes systemd[1]: Starting user@1001.service - User Manager for UID 1001...
+40:2026-02-23T18:29:40.144113-05:00 osboxes snapd-desktop-i[3175]: Detected new session 12 at /org/freedesktop/login1/session/_312
+41:2026-02-23T18:29:40.425846-05:00 osboxes systemd[4556]: Queued start job for default target default.target.
+42:2026-02-23T18:29:40.440872-05:00 osboxes systemd[4556]: Created slice app.slice - User Application Slice.
+43:2026-02-23T18:29:40.442063-05:00 osboxes systemd[4556]: Created slice session.slice - User Core Session Slice.
+44:2026-02-23T18:29:40.443341-05:00 osboxes systemd[4556]: Started ubuntu-report.path - Pending report trigger for Ubuntu Report.
+45:2026-02-23T18:29:40.443543-05:00 osboxes systemd[4556]: Started launchpadlib-cache-clean.timer - Clean up old files in the Launchpadlib cache.
+46:2026-02-23T18:29:40.443821-05:00 osboxes systemd[4556]: Started snap.firmware-updater.firmware-notifier.timer - Timer firmware-notifier for snap application firmware-updater.firmware-notifier.
+47:2026-02-23T18:29:40.444104-05:00 osboxes systemd[4556]: Reached target paths.target - Paths.
+48:2026-02-23T18:29:40.444198-05:00 osboxes systemd[4556]: Reached target timers.target - Timers.
+49:2026-02-23T18:29:40.449356-05:00 osboxes systemd[4556]: Starting dbus.socket - D-Bus User Message Bus Socket...
+50:2026-02-23T18:29:40.449727-05:00 osboxes systemd[4556]: Listening on dirmngr.socket - GnuPG network certificate management daemon.
+51:2026-02-23T18:29:40.454492-05:00 osboxes systemd[4556]: Starting gcr-ssh-agent.socket - GCR ssh-agent wrapper...
+52:2026-02-23T18:29:40.456463-05:00 osboxes systemd[4556]: Listening on gnome-keyring-daemon.socket - GNOME Keyring daemon.
+53:2026-02-23T18:29:40.456606-05:00 osboxes systemd[4556]: Listening on gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+54:2026-02-23T18:29:40.456877-05:00 osboxes systemd[4556]: Listening on gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+55:2026-02-23T18:29:40.461058-05:00 osboxes systemd[4556]: Starting gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation)...
+56:2026-02-23T18:29:40.461288-05:00 osboxes systemd[4556]: Listening on gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+57:2026-02-23T18:29:40.461393-05:00 osboxes systemd[4556]: Listening on keyboxd.socket - GnuPG public key management service.
+58:2026-02-23T18:29:40.461484-05:00 osboxes systemd[4556]: Listening on pipewire-pulse.socket - PipeWire PulseAudio.
+59:2026-02-23T18:29:40.461696-05:00 osboxes systemd[4556]: Listening on pipewire.socket - PipeWire Multimedia System Sockets.
+60:2026-02-23T18:29:40.461794-05:00 osboxes systemd[4556]: Listening on pk-debconf-helper.socket - debconf communication socket.
+61:2026-02-23T18:29:40.461878-05:00 osboxes systemd[4556]: Listening on snapd.session-agent.socket - REST API socket for snapd user session agent.
+62:2026-02-23T18:29:40.461961-05:00 osboxes systemd[4556]: Listening on speech-dispatcher.socket - Speech Dispatcher Socket.
+63:2026-02-23T18:29:40.548456-05:00 osboxes systemd[4556]: Listening on gcr-ssh-agent.socket - GCR ssh-agent wrapper.
+64:2026-02-23T18:29:40.555258-05:00 osboxes systemd[4556]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+65:2026-02-23T18:29:40.616444-05:00 osboxes systemd[4556]: Listening on gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+66:2026-02-23T18:29:40.619503-05:00 osboxes systemd[4556]: Reached target sockets.target - Sockets.
+67:2026-02-23T18:29:40.621158-05:00 osboxes systemd[4556]: Reached target basic.target - Basic System.
+68:2026-02-23T18:29:40.621369-05:00 osboxes systemd[1]: Started user@1001.service - User Manager for UID 1001.
+69:2026-02-23T18:29:40.626210-05:00 osboxes systemd[4556]: Starting gnome-initial-setup-copy-worker.service - GNOME Initial Setup Copy Worker...
+70:2026-02-23T18:29:40.632178-05:00 osboxes systemd[1]: Started session-11.scope - Session 11 of User alice.
+71:2026-02-23T18:29:40.637854-05:00 osboxes systemd[4556]: Started mpris-proxy.service - Bluetooth mpris proxy.
+72:2026-02-23T18:29:40.643487-05:00 osboxes systemd[4556]: Started pipewire.service - PipeWire Multimedia Service.
+73:2026-02-23T18:29:40.655218-05:00 osboxes systemd[4556]: Started filter-chain.service - PipeWire filter chain daemon.
+74:2026-02-23T18:29:40.694473-05:00 osboxes systemd[4556]: Started snap.prompting-client.daemon.service - Service for snap application prompting-client.daemon.
+75:2026-02-23T18:29:40.701304-05:00 osboxes systemd[4556]: Started snap.snapd-desktop-integration.snapd-desktop-integration.service - Service for snap application snapd-desktop-integration.snapd-desktop-integration.
+76:2026-02-23T18:29:40.710402-05:00 osboxes systemd[4556]: Started wireplumber.service - Multimedia Service Session Manager.
+77:2026-02-23T18:29:40.721489-05:00 osboxes systemd[4556]: Started pipewire-pulse.service - PipeWire PulseAudio.
+78:2026-02-23T18:29:40.885036-05:00 osboxes systemd[4556]: Finished gnome-initial-setup-copy-worker.service - GNOME Initial Setup Copy Worker.
+79:2026-02-23T18:29:40.898228-05:00 osboxes systemd[4556]: Reached target default.target - Main User Target.
+80:2026-02-23T18:29:40.899483-05:00 osboxes systemd[4556]: Startup finished in 721ms.
+81:2026-02-23T18:29:40.922403-05:00 osboxes systemd[4556]: Starting dbus.service - D-Bus User Message Bus...
+82:2026-02-23T18:29:41.280818-05:00 osboxes dbus-daemon[4593]: [session uid=1001 pid=4593 pidfd=5] AppArmor D-Bus mediation is enabled
+83:2026-02-23T18:29:41.285259-05:00 osboxes systemd[4556]: Started dbus.service - D-Bus User Message Bus.
+91:2026-02-23T18:29:41.930538-05:00 osboxes dbus-daemon[4593]: [session uid=1001 pid=4593 pidfd=5] Activating via systemd: service name='org.freedesktop.portal.Documents' unit='xdg-document-portal.service' requested by ':1.10' (uid=1001 pid=4578 comm="/usr/bin/snap run snapd-desktop-integration" label="unconfined")
+92:2026-02-23T18:29:41.944426-05:00 osboxes systemd[4556]: Starting xdg-document-portal.service - flatpak document portal service...
+93:2026-02-23T18:29:42.020016-05:00 osboxes dbus-daemon[4593]: [session uid=1001 pid=4593 pidfd=5] Activating via systemd: service name='org.freedesktop.impl.portal.PermissionStore' unit='xdg-permission-store.service' requested by ':1.12' (uid=1001 pid=4683 comm="/usr/libexec/xdg-document-portal" label="unconfined")
+94:2026-02-23T18:29:42.051694-05:00 osboxes systemd[4556]: Starting xdg-permission-store.service - sandboxed app permission store...
+95:2026-02-23T18:29:42.557665-05:00 osboxes dbus-daemon[4593]: [session uid=1001 pid=4593 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.PermissionStore'
+96:2026-02-23T18:29:42.559094-05:00 osboxes systemd[4556]: Started xdg-permission-store.service - sandboxed app permission store.
+97:2026-02-23T18:29:42.578409-05:00 osboxes dbus-daemon[4593]: [session uid=1001 pid=4593 pidfd=5] Successfully activated service 'org.freedesktop.portal.Documents'
+98:2026-02-23T18:29:42.578965-05:00 osboxes systemd[4556]: Started xdg-document-portal.service - flatpak document portal service.
+100:2026-02-23T18:29:42.891257-05:00 osboxes systemd[2020]: Starting update-notifier-release.service - Notification regarding a new release of Ubuntu...
+101:2026-02-23T18:29:43.763008-05:00 osboxes snapd-desktop-i[4804]: Failed to do gtk init. Waiting for a new session with desktop capabilities.
+102:2026-02-23T18:29:43.809509-05:00 osboxes snapd-desktop-i[4804]: Checking session /org/freedesktop/login1/session/_311...
+103:2026-02-23T18:29:43.814356-05:00 osboxes snapd-desktop-i[4804]: Checking session /org/freedesktop/login1/session/c2...
+104:2026-02-23T18:29:43.818208-05:00 osboxes snapd-desktop-i[4804]: Checking session /org/freedesktop/login1/session/_34...
+105:2026-02-23T18:29:43.823224-05:00 osboxes snapd-desktop-i[4804]: Checking session /org/freedesktop/login1/session/_33...
+106:2026-02-23T18:29:43.827211-05:00 osboxes snapd-desktop-i[4804]: Checking session /org/freedesktop/login1/session/_32...
+107:2026-02-23T18:29:43.831816-05:00 osboxes snapd-desktop-i[4804]: Checking session /org/freedesktop/login1/session/_312...
+113:2026-02-23T18:29:43.952361-05:00 osboxes systemd[4556]: snap.prompting-client.daemon.service: Main process exited, code=exited, status=1/FAILURE
+114:2026-02-23T18:29:43.953297-05:00 osboxes systemd[4556]: snap.prompting-client.daemon.service: Failed with result 'exit-code'.
+115:2026-02-23T18:30:00.366421-05:00 osboxes systemd[1]: Starting sysstat-collect.service - system activity accounting tool...
+116:2026-02-23T18:30:00.512579-05:00 osboxes systemd[1]: sysstat-collect.service: Deactivated successfully.
+117:2026-02-23T18:30:00.514125-05:00 osboxes systemd[1]: Finished sysstat-collect.service - system activity accounting tool.
+118:2026-02-23T18:30:01.987525-05:00 osboxes CRON[4834]: (root) CMD ([ -x /etc/init.d/anacron ] && if [ ! -d /run/systemd/system ]; then /usr/sbin/invoke-rc.d anacron start >/dev/null; fi)
+122:2026-02-23T18:30:05.113542-05:00 osboxes systemd[2020]: Finished update-notifier-release.service - Notification regarding a new release of Ubuntu.
+123:2026-02-23T18:30:05.117290-05:00 osboxes systemd[2020]: update-notifier-release.service: Consumed 1.450s CPU time, 39.8M memory peak.
+124:2026-02-23T18:30:31.769916-05:00 osboxes systemd[1]: Started anacron.service - Run anacron jobs.
+127:2026-02-23T18:30:31.857139-05:00 osboxes systemd[1]: anacron.service: Deactivated successfully.
+129:2026-02-23T18:30:53.003727-05:00 osboxes dbus-daemon[1025]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' unit='dbus-org.freedesktop.nm-dispatcher.service' requested by ':1.13' (uid=0 pid=1133 comm="/usr/sbin/NetworkManager --no-daemon" label="unconfined")
+130:2026-02-23T18:30:53.027286-05:00 osboxes systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service...
+132:2026-02-23T18:30:53.096568-05:00 osboxes systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+133:2026-02-23T18:31:03.111463-05:00 osboxes systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+135:2026-02-23T18:33:30.881035-05:00 osboxes systemd[1]: session-11.scope: Deactivated successfully.
+136:2026-02-23T18:33:30.884097-05:00 osboxes systemd[1]: session-11.scope: Consumed 8.740s CPU time, 28.6M memory peak.
+137:2026-02-23T18:33:38.404512-05:00 osboxes systemd[1]: Starting motd-news.service - Message of the Day...
+138:2026-02-23T18:33:38.475616-05:00 osboxes systemd[1]: motd-news.service: Deactivated successfully.
+139:2026-02-23T18:33:38.475791-05:00 osboxes systemd[1]: Finished motd-news.service - Message of the Day.
+140:2026-02-23T18:33:41.132761-05:00 osboxes systemd[1]: Stopping user@1001.service - User Manager for UID 1001...
+141:2026-02-23T18:33:41.139162-05:00 osboxes systemd[4556]: Activating special unit exit.target...
+142:2026-02-23T18:33:41.149619-05:00 osboxes systemd[4556]: Stopped target default.target - Main User Target.
+143:2026-02-23T18:33:41.154877-05:00 osboxes systemd[4556]: Stopping dbus.service - D-Bus User Message Bus...
+145:2026-02-23T18:33:41.177279-05:00 osboxes systemd[4556]: Stopping filter-chain.service - PipeWire filter chain daemon...
+146:2026-02-23T18:33:41.178241-05:00 osboxes systemd[4556]: Stopping mpris-proxy.service - Bluetooth mpris proxy...
+147:2026-02-23T18:33:41.178803-05:00 osboxes systemd[4556]: Stopping pipewire-pulse.service - PipeWire PulseAudio...
+148:2026-02-23T18:33:41.178912-05:00 osboxes systemd[4556]: Stopping snap.snapd-desktop-integration.snapd-desktop-integration.service - Service for snap application snapd-desktop-integration.snapd-desktop-integration...
+149:2026-02-23T18:33:41.179008-05:00 osboxes systemd[4556]: Stopping xdg-document-portal.service - flatpak document portal service...
+150:2026-02-23T18:33:41.179103-05:00 osboxes systemd[4556]: Stopping xdg-permission-store.service - sandboxed app permission store...
+151:2026-02-23T18:33:41.179190-05:00 osboxes systemd[4556]: mpris-proxy.service: Main process exited, code=exited, status=1/FAILURE
+152:2026-02-23T18:33:41.179480-05:00 osboxes systemd[4556]: mpris-proxy.service: Failed with result 'exit-code'.
+154:2026-02-23T18:33:41.183203-05:00 osboxes systemd[4556]: Stopped mpris-proxy.service - Bluetooth mpris proxy.
+155:2026-02-23T18:33:41.195730-05:00 osboxes systemd[4556]: Stopped dbus.service - D-Bus User Message Bus.
+156:2026-02-23T18:33:41.202896-05:00 osboxes systemd[4556]: Stopped filter-chain.service - PipeWire filter chain daemon.
+157:2026-02-23T18:33:41.221187-05:00 osboxes systemd[4556]: xdg-permission-store.service: Main process exited, code=exited, status=1/FAILURE
+158:2026-02-23T18:33:41.221490-05:00 osboxes systemd[4556]: xdg-permission-store.service: Failed with result 'exit-code'.
+159:2026-02-23T18:33:41.222542-05:00 osboxes systemd[4556]: Stopped xdg-permission-store.service - sandboxed app permission store.
+160:2026-02-23T18:33:41.225786-05:00 osboxes systemd[4556]: snap.snapd-desktop-integration.snapd-desktop-integration.service: Main process exited, code=exited, status=143/n/a
+161:2026-02-23T18:33:41.225925-05:00 osboxes systemd[4556]: snap.snapd-desktop-integration.snapd-desktop-integration.service: Failed with result 'exit-code'.
+162:2026-02-23T18:33:41.231423-05:00 osboxes systemd[4556]: Stopped snap.snapd-desktop-integration.snapd-desktop-integration.service - Service for snap application snapd-desktop-integration.snapd-desktop-integration.
+163:2026-02-23T18:33:41.233281-05:00 osboxes systemd[4556]: snap.snapd-desktop-integration.snapd-desktop-integration.service: Consumed 1.135s CPU time, 9.7M memory peak.
+164:2026-02-23T18:33:41.261070-05:00 osboxes systemd[4556]: Stopped pipewire-pulse.service - PipeWire PulseAudio.
+165:2026-02-23T18:33:41.262485-05:00 osboxes systemd[4556]: Stopping wireplumber.service - Multimedia Service Session Manager...
+168:2026-02-23T18:33:41.285411-05:00 osboxes systemd[4556]: Stopped wireplumber.service - Multimedia Service Session Manager.
+169:2026-02-23T18:33:41.285708-05:00 osboxes systemd[4556]: Stopping pipewire.service - PipeWire Multimedia Service...
+170:2026-02-23T18:33:41.297911-05:00 osboxes systemd[1]: run-user-1001-doc.mount: Deactivated successfully.
+171:2026-02-23T18:33:41.327650-05:00 osboxes systemd[4556]: Stopped pipewire.service - PipeWire Multimedia Service.
+173:2026-02-23T18:33:41.340681-05:00 osboxes systemd[4556]: xdg-document-portal.service: Main process exited, code=exited, status=20/n/a
+174:2026-02-23T18:33:41.340977-05:00 osboxes systemd[4556]: xdg-document-portal.service: Failed with result 'exit-code'.
+175:2026-02-23T18:33:41.344093-05:00 osboxes systemd[4556]: Stopped xdg-document-portal.service - flatpak document portal service.
+176:2026-02-23T18:33:41.344823-05:00 osboxes systemd[4556]: Removed slice session.slice - User Core Session Slice.
+177:2026-02-23T18:33:41.344941-05:00 osboxes systemd[4556]: Stopped target basic.target - Basic System.
+178:2026-02-23T18:33:41.346298-05:00 osboxes systemd[4556]: Stopped target paths.target - Paths.
+179:2026-02-23T18:33:41.350207-05:00 osboxes systemd[4556]: Stopped ubuntu-report.path - Pending report trigger for Ubuntu Report.
+180:2026-02-23T18:33:41.351080-05:00 osboxes systemd[4556]: Stopped target sockets.target - Sockets.
+181:2026-02-23T18:33:41.352339-05:00 osboxes systemd[4556]: Stopped target timers.target - Timers.
+182:2026-02-23T18:33:41.352556-05:00 osboxes systemd[4556]: Stopped launchpadlib-cache-clean.timer - Clean up old files in the Launchpadlib cache.
+183:2026-02-23T18:33:41.352743-05:00 osboxes systemd[4556]: Stopped snap.firmware-updater.firmware-notifier.timer - Timer firmware-notifier for snap application firmware-updater.firmware-notifier.
+184:2026-02-23T18:33:41.369002-05:00 osboxes systemd[4556]: Closed dbus.socket - D-Bus User Message Bus Socket.
+185:2026-02-23T18:33:41.370798-05:00 osboxes systemd[4556]: Closed dirmngr.socket - GnuPG network certificate management daemon.
+186:2026-02-23T18:33:41.373176-05:00 osboxes systemd[4556]: Closed gcr-ssh-agent.socket - GCR ssh-agent wrapper.
+187:2026-02-23T18:33:41.375074-05:00 osboxes systemd[4556]: Closed gnome-keyring-daemon.socket - GNOME Keyring daemon.
+188:2026-02-23T18:33:41.376503-05:00 osboxes systemd[4556]: Closed gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+189:2026-02-23T18:33:41.379075-05:00 osboxes systemd[4556]: Closed gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+190:2026-02-23T18:33:41.382614-05:00 osboxes systemd[4556]: Stopping gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation)...
+191:2026-02-23T18:33:41.382853-05:00 osboxes systemd[4556]: Closed gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+192:2026-02-23T18:33:41.382996-05:00 osboxes systemd[4556]: Closed keyboxd.socket - GnuPG public key management service.
+193:2026-02-23T18:33:41.383138-05:00 osboxes systemd[4556]: Closed pipewire-pulse.socket - PipeWire PulseAudio.
+194:2026-02-23T18:33:41.383365-05:00 osboxes systemd[4556]: Closed pipewire.socket - PipeWire Multimedia System Sockets.
+195:2026-02-23T18:33:41.384411-05:00 osboxes systemd[4556]: Closed pk-debconf-helper.socket - debconf communication socket.
+196:2026-02-23T18:33:41.387349-05:00 osboxes systemd[4556]: Closed snapd.session-agent.socket - REST API socket for snapd user session agent.
+197:2026-02-23T18:33:41.387582-05:00 osboxes systemd[4556]: Closed speech-dispatcher.socket - Speech Dispatcher Socket.
+198:2026-02-23T18:33:41.527251-05:00 osboxes systemd[4556]: Closed gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+199:2026-02-23T18:33:41.528321-05:00 osboxes systemd[4556]: Removed slice app.slice - User Application Slice.
+200:2026-02-23T18:33:41.528502-05:00 osboxes systemd[4556]: app.slice: Consumed 2.355s CPU time, 19.5M memory peak.
+201:2026-02-23T18:33:41.529220-05:00 osboxes systemd[4556]: Reached target shutdown.target - Shutdown.
+202:2026-02-23T18:33:41.529655-05:00 osboxes systemd[4556]: Finished systemd-exit.service - Exit the Session.
+203:2026-02-23T18:33:41.529742-05:00 osboxes systemd[4556]: Reached target exit.target - Exit the Session.
+204:2026-02-23T18:33:41.570997-05:00 osboxes systemd[1]: user@1001.service: Deactivated successfully.
+205:2026-02-23T18:33:41.574026-05:00 osboxes systemd[1]: Stopped user@1001.service - User Manager for UID 1001.
+206:2026-02-23T18:33:41.576178-05:00 osboxes systemd[1]: user@1001.service: Consumed 3.743s CPU time, 35.1M memory peak.
+207:2026-02-23T18:33:41.593936-05:00 osboxes systemd[1]: Stopping user-runtime-dir@1001.service - User Runtime Directory /run/user/1001...
+208:2026-02-23T18:33:41.678904-05:00 osboxes systemd[1]: run-user-1001.mount: Deactivated successfully.
+209:2026-02-23T18:33:41.689985-05:00 osboxes systemd[1]: user-runtime-dir@1001.service: Deactivated successfully.
+210:2026-02-23T18:33:41.692203-05:00 osboxes systemd[1]: Stopped user-runtime-dir@1001.service - User Runtime Directory /run/user/1001.
+211:2026-02-23T18:33:41.701259-05:00 osboxes systemd[1]: Removed slice user-1001.slice - User Slice of UID 1001.
+212:2026-02-23T18:33:41.703600-05:00 osboxes systemd[1]: user-1001.slice: Consumed 12.589s CPU time, 63M memory peak.
+213:2026-02-23T18:35:01.266480-05:00 osboxes dbus-daemon[1025]: [system] Activating via systemd: service name='net.reactivated.Fprint' unit='fprintd.service' requested by ':1.87' (uid=1000 pid=2258 comm="/usr/bin/gnome-shell" label="unconfined")
+214:2026-02-23T18:35:01.277166-05:00 osboxes systemd[1]: Starting fprintd.service - Fingerprint Authentication Daemon...
+216:2026-02-23T18:35:01.429229-05:00 osboxes systemd[1]: Started fprintd.service - Fingerprint Authentication Daemon.
+218:2026-02-23T18:35:06.210530-05:00 osboxes dbus-daemon[2042]: [session uid=1000 pid=2042 pidfd=5] Activating service name='org.freedesktop.FileManager1' requested by ':1.33' (uid=1000 pid=2258 comm="/usr/bin/gnome-shell" label="unconfined")
+220:2026-02-23T18:35:06.261916-05:00 osboxes dbus-daemon[2042]: [session uid=1000 pid=2042 pidfd=5] Successfully activated service 'org.freedesktop.FileManager1'
+257:2026-02-23T18:35:31.912070-05:00 osboxes systemd[1]: fprintd.service: Deactivated successfully.
+259:2026-02-23T18:35:53.143682-05:00 osboxes dbus-daemon[1025]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' unit='dbus-org.freedesktop.nm-dispatcher.service' requested by ':1.13' (uid=0 pid=1133 comm="/usr/sbin/NetworkManager --no-daemon" label="unconfined")
+260:2026-02-23T18:35:53.150128-05:00 osboxes systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service...
+262:2026-02-23T18:35:53.187408-05:00 osboxes systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+263:2026-02-23T18:36:03.309373-05:00 osboxes systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.

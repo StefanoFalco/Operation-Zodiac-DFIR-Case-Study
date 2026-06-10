@@ -1,0 +1,38 @@
+STEP 5 - Host Forensics: bash_history.copy Notes
+
+Purpose:
+Analyse bash_history.copy to reconstruct attacker shell activity after SSH access.
+
+Evidence used:
+- 02_working_copies/bash_history.copy
+- 02_working_copies/auth.log
+- 02_working_copies/syslog
+- 02_working_copies/network.pcap
+
+Generated outputs:
+- 06_host_forensics/40_bash_history_file_info.txt
+- 06_host_forensics/43_bash_history_xxd_first_256.txt
+- 06_host_forensics/45_bash_history_strings_offsets.txt
+- 06_host_forensics/46_bash_history_keyword_focus.txt
+- 06_host_forensics/48_bash_history_reconstructed_commands.txt
+- 06_host_forensics/49_bash_history_ctf_candidates.txt
+- 06_host_forensics/50_bash_history_summary.txt
+- 06_host_forensics/51_http_requests_correlated_with_bash_history.txt
+- 06_host_forensics/52_ssh_session_window_authlog.txt
+- 06_host_forensics/53_syslog_host_activity_focus.txt
+- 11_timeline/host_network_timeline_preliminary.csv
+
+Method:
+1. Perform non-invasive inspection of bash_history.copy.
+2. Use xxd to observe binary/obfuscated sections.
+3. Use strings and a parser to extract printable shell commands.
+4. Search for CTF{...} strings.
+5. Correlate commands with PCAP HTTP GET requests and auth.log SSH session records.
+
+Interpretation to complete:
+- Commands such as wget, chmod, ./ransomware, cat and echo describe attacker shell activity.
+- HTTP GET /ransomware and GET /ransome.jpg corroborate the wget commands.
+- auth.log confirms the SSH session as alice from 192.168.1.90.
+- A CTF string appearing in an echo command inside bash_history.copy is treated as the Host-domain Flag 3, if corroborated by the SSH session window and network activity.
+
+No malware was executed during this phase.

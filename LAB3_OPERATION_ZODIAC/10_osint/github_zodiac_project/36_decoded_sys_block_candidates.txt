@@ -1,0 +1,12 @@
+------------------------------------------------------------
+Base64 candidate:
+eyJvcGVyYXRvcl9pZCI6Inplcm9kYXl6b2RpYWNAbGliZXJvLml0Iiwic2VjdXJpdHlfa2V5IjoiQWxkb1ZpbmNlMjAyNiEiLCJhY2Nlc3NfbGV2ZWwiOjksInJlZ2lvbiI6IkVVLVNPVVRIIiwiZmxhZyI6IkNURntXSDBfVjRMMUQ0VDNTX09OX0NMMUVOVF9TMUQzfSJ9
+
+Decoded content:
+{"operator_id":"zerodayzodiac@libero.it","security_key":"AldoVince2026!","access_level":9,"region":"EU-SOUTH","flag":"CTF{WH0_V4L1D4T3S_ON_CL1ENT_S1D3}"}
+------------------------------------------------------------
+Base64 candidate:
+REDACTED
+
+Decoded content:
+D@À	1

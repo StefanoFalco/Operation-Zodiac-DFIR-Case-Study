@@ -1,0 +1,11 @@
+101:2026-02-23T18:25:01.245663-05:00 osboxes CRON[4398]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+102:2026-02-23T18:25:01.322422-05:00 osboxes CRON[4398]: pam_unix(cron:session): session closed for user root
+372:2026-02-23T18:29:39.879700-05:00 osboxes sshd-session[4552]: Accepted publickey for alice from 192.168.1.90 port 53716 ssh2: RSA SHA256:drNnR/DX26en9Mx1mEpZC6P38OZJy6Q+iOOcHErxay0
+373:2026-02-23T18:29:39.885742-05:00 osboxes sshd-session[4552]: pam_unix(sshd:session): session opened for user alice(uid=1001) by alice(uid=0)
+375:2026-02-23T18:29:40.116265-05:00 osboxes (systemd): pam_unix(systemd-user:session): session opened for user alice(uid=1001) by alice(uid=0)
+377:2026-02-23T18:30:01.986845-05:00 osboxes CRON[4833]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+378:2026-02-23T18:30:01.991646-05:00 osboxes CRON[4833]: pam_unix(cron:session): session closed for user root
+382:2026-02-23T18:33:30.870125-05:00 osboxes sshd-session[4552]: pam_unix(sshd:session): session closed for user alice
+385:2026-02-23T18:33:41.570144-05:00 osboxes (sd-pam): pam_unix(systemd-user:session): session closed for user alice
+387:2026-02-23T18:35:01.795176-05:00 osboxes CRON[4935]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+388:2026-02-23T18:35:01.807998-05:00 osboxes CRON[4935]: pam_unix(cron:session): session closed for user root

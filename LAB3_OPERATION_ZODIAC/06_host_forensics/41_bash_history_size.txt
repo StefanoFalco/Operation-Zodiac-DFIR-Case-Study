@@ -1,0 +1,1 @@
+-rwxrwxrwx 1 caine caine 579 mag 20 13:54 /mnt/host_work/LAB3_OPERATION_ZODIAC/02_working_copies/bash_history.copy

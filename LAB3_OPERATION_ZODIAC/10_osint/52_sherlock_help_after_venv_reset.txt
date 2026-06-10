@@ -1,0 +1,20 @@
+usage: sherlock [-h] [--version] [--verbose] [--folderoutput FOLDEROUTPUT]
+                [--output OUTPUT] [--tor] [--unique-tor] [--csv] [--xlsx]
+                [--site SITE_NAME] [--proxy PROXY_URL] [--dump-response]
+                [--json JSON_FILE] [--timeout TIMEOUT] [--print-all]
+                [--print-found] [--no-color] [--browse] [--local] [--nsfw]
+                [--no-txt] [--ignore-exclusions]
+                USERNAMES [USERNAMES ...]
+
+Sherlock: Find Usernames Across Social Networks (Version 0.16.0)
+
+positional arguments:
+  USERNAMES             One or more usernames to check with social networks.
+                        Check similar usernames using {?} (replace to '_',
+                        '-', '.').
+
+options:
+  -h, --help            show this help message and exit
+  --version             Display version information and dependencies.
+  --verbose, -v, -d, --debug
+                        Display extra debugging information and metrics.

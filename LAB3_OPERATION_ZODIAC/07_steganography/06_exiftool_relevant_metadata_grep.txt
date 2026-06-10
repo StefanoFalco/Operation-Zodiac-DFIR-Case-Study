@@ -1,0 +1,6 @@
+Directory                       : /mnt/host_work/LAB3_OPERATION_ZODIAC/02_working_copies
+Comment                         : Something is HIDEing in the deep...
+---- XMP-x ----
+XMP Toolkit                     : Image::ExifTool 13.44
+---- XMP-pdf ----
+Author                          : Zero-Day-Zodiac

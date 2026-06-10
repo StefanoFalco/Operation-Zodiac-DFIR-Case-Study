@@ -1,0 +1,15 @@
+STEP 7 - OSINT Rules
+
+Handle investigated:
+Zero-Day-Zodiac
+
+Rules:
+1. Passive OSINT only.
+2. No contact with the subject.
+3. No login.
+4. No account creation.
+5. No private-data access.
+6. No malware upload.
+7. No binary/sample/hash submission to third-party malware services.
+8. Record URL, timestamp, tool, query, and screenshot for every relevant finding.
+9. Hash every screenshot used as evidence.

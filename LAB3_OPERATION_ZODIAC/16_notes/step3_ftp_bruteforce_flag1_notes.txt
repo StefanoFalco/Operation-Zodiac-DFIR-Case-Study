@@ -1,0 +1,35 @@
+STEP 3 - FTP Brute Force and Flag 1 Notes
+
+Purpose:
+Analyse FTP authentication activity in network.pcap and correlate it with auth.log.
+
+Evidence used:
+- 02_working_copies/network.pcap
+- 02_working_copies/auth.log
+
+Generated outputs:
+- 05_network_forensics/20_ftp_full_events.tsv
+- 05_network_forensics/21_ftp_auth_attempts.csv
+- 05_network_forensics/22_ftp_auth_summary.txt
+- 05_network_forensics/23_ftp_successful_logins.txt
+- 05_network_forensics/24_ftp_decoy_flags.txt
+- 06_host_forensics/20_authlog_vsftpd_relevant_events.txt
+- 06_host_forensics/21_authlog_ruser_counts.txt
+- 06_host_forensics/22_authlog_failures_focus.txt
+- 06_host_forensics/23_authlog_success_session_focus.txt
+
+Method:
+1. Extract FTP USER/PASS commands and server responses from the PCAP.
+2. Associate each PASS command with the following FTP response in the same TCP stream.
+3. Treat response code 230 as successful login.
+4. Treat response code 530 as failed login.
+5. Reject CTF-like strings that received 530 Login incorrect as decoy flags.
+6. Corroborate FTP events using auth.log vsftpd/PAM records.
+
+Preliminary interpretation to complete:
+- The attacker appears to be 192.168.1.90 because it initiates repeated FTP connections to 192.168.1.92:21.
+- The victim appears to be 192.168.1.92 because it answers as the FTP service.
+- A genuine Flag 1 candidate must be the password associated with a 230 Login successful response.
+- CTF-like passwords associated with 530 Login incorrect must be documented as decoys, not submitted as valid flags.
+
+No malware was executed during this phase.

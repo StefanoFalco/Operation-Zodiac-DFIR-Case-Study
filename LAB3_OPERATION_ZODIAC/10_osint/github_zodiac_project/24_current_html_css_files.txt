@@ -1,0 +1,460 @@
+============================================================
+index.html
+============================================================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zodiac Network | Restricted Access</title>
+    <link rel="stylesheet" href="assets/css/theme.css">
+</head>
+<body>
+
+    <div class="login-frame">
+
+        <!-- Header -->
+        <div class="frame-header">
+            <div class="status-bar">
+                <span class="status-dot"></span>
+                <span>SECURE CONNECTIONS</span>
+            </div>
+            <h1 class="login-title">ZODIAC_SYSTEM<span class="title-version"></span></h1>
+            <p class="login-subtitle">Network Access Terminal &nbsp;/&nbsp; Sector 88</p>
+        </div>
+
+        <!-- Alert notice -->
+        <div class="notice">
+            <span class="notice-icon">⚠</span>
+            ENCRYPTED TERMINAL ACCESS ONLY
+        </div>
+
+        <!-- Separator -->
+        <div class="divider"><span>AUTH REQUIRED</span></div>
+
+        <!-- Form -->
+        <div class="form-container">
+
+            <div class="field-group">
+                <label class="field-label" for="id_field">// Operator ID</label>
+                <div class="input-wrap">
+                    <span class="input-prefix"></span>
+                    <input type="text" id="id_field" placeholder="enter_operator_id" autocomplete="off" spellcheck="false">
+                </div>
+            </div>
+
+            <div class="field-group">
+                <label class="field-label" for="key_field">// Security Key</label>
+                <div class="input-wrap">
+                    <span class="input-prefix"></span>
+                    <input type="password" id="key_field" placeholder="••••••••••••" autocomplete="off">
+                </div>
+            </div>
+
+            <button onclick="validateAccess()" data-text="INITIATE LOGIN">
+                <span class="btn-text">INITIATE LOGIN</span>
+                <span class="btn-arrow">⟶</span>
+            </button>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <span>Trace ID: 88-ZOD-991</span>
+            <span class="footer-sep">|</span>
+            <span id="session-id">SESSION: --------</span>
+            <span class="footer-sep">|</span>
+            <span>v2.0.1</span>
+        </div>
+
+    </div>
+
+    <script src="assets/js/system-data.js"></script>
+    <script src="assets/js/auth-core.js"></script>
+    <script>
+        // Live clock
+        function updateClock() {
+            const now = new Date();
+            const t = [now.getHours(), now.getMinutes(), now.getSeconds()]
+                .map(n => String(n).padStart(2, '0')).join(':');
+            document.getElementById('clock-display').textContent = t;
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        // Random session ID on load
+        const sid = Array.from({length: 8}, () =>
+            Math.floor(Math.random() * 16).toString(16).toUpperCase()
+        ).join('');
+        document.getElementById('session-id').textContent = 'SESSION: ' + sid;
+
+        // Typing scramble effect on title
+        const titleEl = document.querySelector('.login-title');
+        const finalText = 'ZODIAC_SYSTEM';
+        const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_@#$%';
+        let iteration = 0;
+        const scramble = setInterval(() => {
+            titleEl.childNodes[0].nodeValue = finalText.split('').map((letter, i) => {
+                if (i < iteration) return letter;
+                return chars[Math.floor(Math.random() * chars.length)];
+            }).join('');
+            if (iteration >= finalText.length) clearInterval(scramble);
+            iteration += 0.4;
+        }, 40);
+    </script>
+</body>
+</html>
+============================================================
+portal.html
+============================================================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zodiac Terminal | Operator Dashboard</title>
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <link rel="stylesheet" href="assets/css/portal.css">
+</head>
+<body class="portal-body">
+
+    <span class="ambient-glyph top-left">⌗ ZOD-SYS / DASHBOARD</span>
+    <span class="ambient-glyph top-right" id="clock-display">--:--:--</span>
+    <span class="ambient-glyph bottom-left">Trace ID: 88-ZOD-991</span>
+    <span class="ambient-glyph bottom-right">ENC: AES-256</span>
+
+    <div class="dashboard">
+
+        <header class="dash-header">
+            <div>
+                <h1 class="dash-title">OPERATOR_DASHBOARD</h1>
+                <span class="dash-subtitle">// Zodiac Network — Restricted Shell v2.0</span>
+            </div>
+            <div class="status-bar">
+                <span class="status-dot"></span>
+                <span>ALL OPERATIONS STEALTH</span>
+            </div>
+        </header>
+
+        <div class="dash-divider"></div>
+
+        <!-- Active Tasks -->
+        <section class="panel">
+            <div class="panel-header">
+                <span class="panel-icon">◈</span>
+                <h2>ACTIVE TASKS</h2>
+            </div>
+            <div class="task-list">
+
+                <div class="task-item">
+                    <span class="task-badge staged">STAGED</span>
+                    <span class="task-name">Data Exfiltration from Subnet_A</span>
+                </div>
+
+                <div class="task-item">
+                    <span class="task-badge active">ACTIVE</span>
+                    <span class="task-name">Monitoring NovaDynamics traffic</span>
+                </div>
+
+                <div class="task-item">
+                    <span class="task-badge locked">LOCKED</span>
+                    <span class="task-name">Final Encryption Payload</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- System Metrics -->
+        <section class="panel">
+            <div class="panel-header">
+                <span class="panel-icon">◈</span>
+                <h2>SYSTEM METRICS</h2>
+            </div>
+            <div class="metrics-list">
+                <div class="metric-row">
+                    <span class="metric-label">CPU Load</span>
+                    <span class="metric-value" id="cpu-val">12<span class="metric-unit">%</span></span>
+                </div>
+                <div class="metric-row">
+                    <span class="metric-label">Connections</span>
+                    <span class="metric-value">4 <span class="metric-unit">Active</span></span>
+                </div>
+                <div class="metric-row">
+                    <span class="metric-label">Encryption Status</span>
+                    <span class="metric-value ok">VERIFIED</span>
+                </div>
+            </div>
+            <p class="note">// Note: All operations are currently stealth.</p>
+        </section>
+
+        <footer class="dash-footer">
+            <a href="index.html" class="terminate-link">
+                <span>⏻</span> TERMINATE SESSION
+            </a>
+        </footer>
+
+    </div>
+
+    <script src="assets/js/system-data.js"></script>
+    <script src="assets/js/auth-core.js"></script>
+    <script>
+        function pad(n) { return String(n).padStart(2, '0'); }
+        function updateClock() {
+            const now = new Date();
+            document.getElementById('clock-display').textContent =
+                [now.getHours(), now.getMinutes(), now.getSeconds()].map(pad).join(':');
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        setInterval(() => {
+            const v = Math.floor(10 + Math.random() * 8);
+            document.getElementById('cpu-val').innerHTML = `${v}<span class="metric-unit">%</span>`;
+        }, 2000);
+    </script>
+</body>
+</html>
+============================================================
+assets/css/theme.css
+============================================================
+/* ═══════════════════════════════════════════════
+   CTF PORTAL — NEON HACKER THEME v2.0
+   ═══════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&display=swap');
+
+:root {
+  --neon-green: #00ff41;
+  --neon-dim: #00cc33;
+  --neon-faint: #003b0f;
+  --neon-glow: rgba(0, 255, 65, 0.15);
+  --neon-glow-strong: rgba(0, 255, 65, 0.4);
+  --red-alert: #ff2244;
+  --bg-black: #010a03;
+  --bg-panel: #020d04;
+  --text-dim: #2a5c38;
+}
+
+/* ─── RESET & BASE ─────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-black);
+  color: var(--neon-green);
+  font-family: 'Share Tech Mono', 'Courier New', monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+  cursor: crosshair;
+}
+
+/* ─── BACKGROUND EFFECTS ───────────────────────── */
+
+/* Grid overlay */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0,255,65,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,255,65,0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Scanlines */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.18) 2px,
+    rgba(0, 0, 0, 0.18) 4px
+  );
+  pointer-events: none;
+  z-index: 999;
+  animation: scanroll 12s linear infinite;
+}
+
+@keyframes scanroll {
+  0%   { background-position: 0 0; }
+  100% { background-position: 0 100vh; }
+}
+
+/* ─── LOGIN FRAME ──────────────────────────────── */
+.login-frame {
+  position: relative;
+  z-index: 10;
+  background: var(--bg-panel);
+  border: 1px solid var(--neon-green);
+  padding: 48px 52px;
+  width: 440px;
+  text-align: center;
+
+  /* Layered box shadow for depth glow */
+  box-shadow:
+    0 0 0 1px var(--neon-faint),
+    0 0 20px var(--neon-glow),
+    0 0 60px rgba(0,255,65,0.08),
+    inset 0 0 40px rgba(0,255,65,0.03);
+
+  animation: frameFlicker 8s ease-in-out infinite;
+}
+
+/* Corner decorations */
+.login-frame::before,
+.login-frame::after {
+  content: '';
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border-color: var(--neon-green);
+  border-style: solid;
+}
+.login-frame::before {
+  top: -1px; left: -1px;
+  border-width: 2px 0 0 2px;
+}
+.login-frame::after {
+  bottom: -1px; right: -1px;
+  border-width: 0 2px 2px 0;
+}
+
+@keyframes frameFlicker {
+  0%, 95%, 100% { opacity: 1; }
+  96%           { opacity: 0.92; }
+  97%           { opacity: 1; }
+  98%           { opacity: 0.95; }
+}
+
+/* ─── HEADER / TITLE ───────────────────────────── */
+.login-frame h1,
+.login-title {
+  font-family: 'Orbitron', monospace;
+  font-weight: 900;
+  font-size: 1.5rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--neon-green);
+  text-shadow:
+    0 0 8px var(--neon-green),
+    0 0 24px var(--neon-glow-strong);
+  margin-bottom: 8px;
+}
+
+.login-subtitle {
+  font-size: 0.65rem;
+  letter-spacing: 0.3em;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  margin-bottom: 32px;
+}
+
+/* ─── NOTICE / ERROR BANNER ────────────────────── */
+.notice {
+  color: var(--red-alert);
+  font-size: 0.78em;
+  letter-spacing: 0.08em;
+  margin-bottom: 24px;
+  padding: 10px 14px;
+  border: 1px solid var(--red-alert);
+  background: rgba(255,34,68,0.07);
+  box-shadow: 0 0 12px rgba(255,34,68,0.2), inset 0 0 8px rgba(255,34,68,0.05);
+  animation: alertPulse 2s ease-in-out infinite;
+}
+
+@keyframes alertPulse {
+  0%, 100% { box-shadow: 0 0 12px rgba(255,34,68,0.2), inset 0 0 8px rgba(255,34,68,0.05); }
+  50%       { box-shadow: 0 0 22px rgba(255,34,68,0.4), inset 0 0 12px rgba(255,34,68,0.1); }
+}
+
+/* ─── FIELD GROUPS ─────────────────────────────── */
+.field-group {
+  position: relative;
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.field-label {
+  display: block;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+/* ─── INPUTS ────────────────────────────────────── */
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input {
+  background: rgba(0, 255, 65, 0.03);
+  border: 1px solid #1a5c2a;
+  border-bottom-color: var(--neon-dim);
+  color: var(--neon-green);
+  padding: 13px 16px;
+  width: 100%;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  outline: none;
+  transition: all 0.25s ease;
+  caret-color: var(--neon-green);
+}
+
+input::placeholder {
+  color: #1e4028;
+  letter-spacing: 0.1em;
+}
+
+input:focus {
+  border-color: var(--neon-green);
+  background: rgba(0, 255, 65, 0.06);
+  box-shadow:
+    0 0 0 1px rgba(0,255,65,0.2),
+    0 0 16px rgba(0,255,65,0.1),
+    inset 0 0 10px rgba(0,255,65,0.04);
+}
+
+/* Typing cursor blink on focus */
+input:focus::after {
+  content: '▮';
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+/* ─── BUTTON ────────────────────────────────────── */
+button,
+.btn-primary {
+  position: relative;
+  overflow: hidden;
+  background: transparent;
+  border: 1px solid var(--neon-green);
+  color: var(--neon-green);
+  padding: 14px 24px;
+  width: 100%;
+  cursor: pointer;
+  font-family: 'Orbitron', monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  margin-top: 24px;
+  transition: all 0.2s ease;
+  box-shadow: 0 0 12px rgba(0,255,65,0.15), inset 0 0 12px rgba(0,255,65,0.04);
+

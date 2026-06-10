@@ -1,0 +1,84 @@
+LAB3_OPERATION_ZODIAC - Shutdown Snapshot
+Generated at: mer 20 mag 2026, 15:43:58, BST
+
+CASE_ROOT=/mnt/host_work/LAB3_OPERATION_ZODIAC
+
+Important files:
+total 13K
+drwxrwxrwx 1 caine caine 4,0K mag 20 14:49 .
+drwxrwxrwx 1 caine caine 4,0K mag 20 14:47 ..
+-rwxrwxrwx 1 caine caine 1,1K mag 20 14:49 chain_of_custody_initial.csv
+-rwxrwxrwx 1 caine caine  274 mag 20 14:49 md5_original_evidence.txt
+-rwxrwxrwx 1 caine caine  466 mag 20 14:49 sha256_original_evidence.txt
+
+total 9,4M
+drwxrwxrwx 1 caine caine 8,0K mag 20 15:20 .
+drwxrwxrwx 1 caine caine 4,0K mag 20 14:47 ..
+-rwxrwxrwx 1 caine caine 1,2K mag 20 14:55 00_capinfos_network_pcap.txt
+-rwxrwxrwx 1 caine caine 2,1K mag 20 14:57 01_protocol_hierarchy.txt
+-rwxrwxrwx 1 caine caine  931 mag 20 14:57 02_ip_endpoints.txt
+-rwxrwxrwx 1 caine caine 9,0M mag 20 14:57 03_tcp_conversations.txt
+-rwxrwxrwx 1 caine caine 1,5K mag 20 14:57 04_udp_conversations.txt
+-rwxrwxrwx 1 caine caine  125 mag 20 14:57 05_unique_ip_addresses_counted.txt
+-rwxrwxrwx 1 caine caine 2,5K mag 20 14:57 06_first_30_packets_summary.tsv
+-rwxrwxrwx 1 caine caine    5 mag 20 15:01 07_ftp_packet_count.txt
+-rwxrwxrwx 1 caine caine    5 mag 20 15:01 08_ssh_packet_count.txt
+-rwxrwxrwx 1 caine caine    2 mag 20 15:01 09_http_request_count.txt
+-rwxrwxrwx 1 caine caine 100K mag 20 15:01 10_ftp_commands_responses.tsv
+-rwxrwxrwx 1 caine caine  484 mag 20 15:01 11_http_requests.tsv
+-rwxrwxrwx 1 caine caine 2,8K mag 20 15:01 12_ssh_first_packets.tsv
+-rwxrwxrwx 1 caine caine 146K mag 20 15:18 20_ftp_full_events.tsv
+-rwxrwxrwx 1 caine caine  45K mag 20 15:20 21_ftp_auth_attempts.csv
+-rwxrwxrwx 1 caine caine  13K mag 20 15:20 22_ftp_auth_summary.txt
+-rwxrwxrwx 1 caine caine  268 mag 20 15:20 23_ftp_successful_logins.txt
+-rwxrwxrwx 1 caine caine  11K mag 20 15:20 24_ftp_decoy_flags.txt
+
+total 97K
+drwxrwxrwx 1 caine caine 4,0K mag 20 15:24 .
+drwxrwxrwx 1 caine caine 4,0K mag 20 14:47 ..
+-rwxrwxrwx 1 caine caine  51K mag 20 15:24 20_authlog_vsftpd_relevant_events.txt
+-rwxrwxrwx 1 caine caine  202 mag 20 15:24 21_authlog_ruser_counts.txt
+-rwxrwxrwx 1 caine caine  32K mag 20 15:24 22_authlog_failures_focus.txt
+-rwxrwxrwx 1 caine caine 1,5K mag 20 15:24 23_authlog_success_session_focus.txt
+
+Next session:
+LAB3_OPERATION_ZODIAC - Resume Notes
+
+Completed phases:
+1. Shared folders restored and mounted:
+   - /mnt/host_images as evidence source
+   - /mnt/host_work as working area
+
+2. Evidence intake completed:
+   - Artefacts copied into 01_original_evidence
+   - Working copies created in 02_working_copies
+   - SHA-256 hashes computed
+   - Initial chain of custody created
+   - Non-invasive file identification completed
+
+3. Initial PCAP survey completed:
+   - capinfos
+   - protocol hierarchy
+   - IP endpoints
+   - TCP/UDP conversations
+   - FTP/SSH/HTTP focus
+   - Wireshark screenshots collected
+
+4. FTP brute-force analysis completed:
+   - FTP USER/PASS extraction
+   - Successful and failed logins parsed
+   - Flag 1 identified
+   - Decoy flags documented
+   - auth.log correlation started
+
+Current confirmed finding:
+- Flag 1: CTF{FTP_S3nd_P141nt3xt_Cr3ds}
+- Valid because it is associated with FTP response code 230 Login successful for user alice.
+- Decoy CTF-like passwords associated with 530 Login incorrect were rejected.
+
+Next phase:
+STEP 4 - FTP post-authentication reconstruction:
+- Analyse successful FTP stream 65622.
+- Identify MDTM id_rsa_backup.
+- Extract/confirm flag2.txt from FTP data channel.
+- Document FTP data transfer and relation to later SSH public key login.

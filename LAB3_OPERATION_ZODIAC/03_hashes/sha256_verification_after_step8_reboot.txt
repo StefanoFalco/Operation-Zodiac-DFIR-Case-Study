@@ -1,0 +1,6 @@
+network.pcap: OK
+auth.log: OK
+syslog: OK
+bash_history.copy: OK
+ransomware: OK
+ransome.jpg: OK

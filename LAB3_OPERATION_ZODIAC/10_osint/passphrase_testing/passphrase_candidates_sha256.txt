@@ -1,0 +1,1 @@
+4acbd3471530895441819b3a66457da7ce74782df6c471a0ddf480dc5887c349  /mnt/host_work/LAB3_OPERATION_ZODIAC/10_osint/passphrase_testing/passphrase_candidates.txt

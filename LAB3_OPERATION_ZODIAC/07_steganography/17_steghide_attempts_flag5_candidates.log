@@ -1,0 +1,65 @@
+---- Attempt 1 ----
+Candidate: CTF{X0R_D3crypt10n_K3y_2026_S3cur3_Log1c}
+steghide: could not extract any data with that passphrase!
+[FAILED] Candidate did not work.
+
+---- Attempt 2 ----
+Candidate: CTF{X0R_D3crypt10n_K3y_2026_S3cur3_Log1c
+steghide: could not extract any data with that passphrase!
+[FAILED] Candidate did not work.
+
+---- Attempt 3 ----
+Candidate: X0R_D3crypt10n_K3y_2026_S3cur3_Log1c
+steghide: could not extract any data with that passphrase!
+[FAILED] Candidate did not work.
+
+---- Attempt 4 ----
+Candidate: X0R_D3crypt10n_K3y_2026_S3cur3_Log1c}
+steghide: could not extract any data with that passphrase!
+[FAILED] Candidate did not work.
+
+---- Attempt 5 ----
+Candidate: D3crypt10n_K3y_2026_S3cur3_Log1c
+steghide: could not extract any data with that passphrase!
+[FAILED] Candidate did not work.
+
+---- Attempt 6 ----
+Candidate: D3crypt10n_K3y_2026_S3cur3_Log1c}
+steghide: could not extract any data with that passphrase!
+[FAILED] Candidate did not work.
+
+---- Attempt 7 ----
+Candidate: XOR_D3crypt10n_K3y_2026_S3cur3_Log1c
+steghide: could not extract any data with that passphrase!
+[FAILED] Candidate did not work.
+
+---- Attempt 8 ----
+Candidate: X0R_D3crypt10n_K3y
+steghide: could not extract any data with that passphrase!
+[FAILED] Candidate did not work.
+
+---- Attempt 9 ----
+Candidate: D3crypt10n_K3y
+steghide: could not extract any data with that passphrase!
+[FAILED] Candidate did not work.
+
+---- Attempt 10 ----
+Candidate: 2026_S3cur3_Log1c
+steghide: could not extract any data with that passphrase!
+[FAILED] Candidate did not work.
+
+---- Attempt 11 ----
+Candidate: S3cur3_Log1c
+steghide: could not extract any data with that passphrase!
+[FAILED] Candidate did not work.
+
+---- Attempt 12 ----
+Candidate: Secure_Logic
+steghide: could not extract any data with that passphrase!
+[FAILED] Candidate did not work.
+
+---- Attempt 13 ----
+Candidate: S3cur3_Log1c}
+steghide: could not extract any data with that passphrase!
+[FAILED] Candidate did not work.
+

@@ -1,0 +1,3 @@
+./assets/js/auth-core.js:9:    if (inputID === MASTER_CONFIG.operator_id && inputKey === MASTER_CONFIG.security_key) {
+./assets/js/system-data.js:19:const RECOVERY_PHRASE = "the_zodiac_is_watching";
+./index.html:39:                    <input type="text" id="id_field" placeholder="enter_operator_id" autocomplete="off" spellcheck="false">

@@ -1,0 +1,33 @@
+---- ExifTool ----
+ExifTool Version Number         : 12.76
+---- System ----
+File Name                       : ransome.jpg
+Directory                       : /mnt/host_work/LAB3_OPERATION_ZODIAC/02_working_copies
+File Size                       : 882 kB
+File Modification Date/Time     : 2026:05:20 13:54:25+01:00
+File Access Date/Time           : 2026:05:24 17:30:35+01:00
+File Inode Change Date/Time     : 2026:05:20 14:49:03+01:00
+File Permissions                : -rwxrwxrwx
+---- File ----
+File Type                       : JPEG
+File Type Extension             : jpg
+MIME Type                       : image/jpeg
+Comment                         : Something is HIDEing in the deep...
+Image Width                     : 1920
+Image Height                    : 1080
+Encoding Process                : Baseline DCT, Huffman coding
+Bits Per Sample                 : 8
+Color Components                : 3
+Y Cb Cr Sub Sampling            : YCbCr4:4:4 (1 1)
+---- JFIF ----
+JFIF Version                    : 1.01
+Resolution Unit                 : None
+X Resolution                    : 1
+Y Resolution                    : 1
+---- XMP-x ----
+XMP Toolkit                     : Image::ExifTool 13.44
+---- XMP-pdf ----
+Author                          : Zero-Day-Zodiac
+---- Composite ----
+Image Size                      : 1920x1080
+Megapixels                      : 2.1

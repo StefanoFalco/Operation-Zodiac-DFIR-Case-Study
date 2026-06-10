@@ -1,0 +1,18 @@
+STEP 7 - Manual OSINT Profile Review Notes
+
+The automated OSINT outputs were manually reviewed to separate useful public evidence from false positives and low-value entries.
+
+Important methodological rule:
+A URL returned by Maigret or Sherlock is not automatically accepted as attribution evidence. Only manually verified public pages with visible handle/profile/project information are treated as relevant.
+
+Manual review outcome:
+- GitHub is the strongest source: it exposes a public Zero-Day-Zodiac profile and a public Zodiac-Project repository.
+- The GitHub repository must be cloned and analysed locally because it may contain passphrase clues, deleted data, commit history, or hardcoded values.
+- GitHub Gist only confirms profile existence; no public gists were visible.
+- gcup.ru provides useful candidate attributes, especially Oleg and Belarus/Bielorussia, but it is not enough alone because the visible username is Zero rather than the full handle.
+- YouTube, TikTok and BoardGameGeek did not provide useful public evidence.
+- Replit required login/OAuth interaction; no authorization was granted because the OSINT phase must remain passive.
+- GeeksForGeeks was inconclusive and should not be used as strong evidence.
+
+Next step:
+Clone and statically analyse the public GitHub repository Zodiac-Project without executing any code.

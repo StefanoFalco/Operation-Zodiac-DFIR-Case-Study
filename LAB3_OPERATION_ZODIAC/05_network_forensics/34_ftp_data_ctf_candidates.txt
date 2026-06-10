@@ -1,0 +1,1 @@
+frame=134238 stream=65626 direction=192.168.1.92:27425->192.168.1.90:51786 candidate=CTF{Bad_B4ckup_Habits_Di3_Hard} saved_payload=/mnt/host_work/LAB3_OPERATION_ZODIAC/05_network_forensics/ftp_data_payload_bins/frame_134238_stream_65626_192.168.1.92_27425_to_192.168.1.90_51786.bin

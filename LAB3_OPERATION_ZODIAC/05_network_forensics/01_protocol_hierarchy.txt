@@ -1,0 +1,37 @@
+
+===================================================================
+Protocol Hierarchy Statistics
+Filter: 
+
+eth                                      frames:141606 bytes:10470688
+  ipv6                                   frames:7 bytes:1170
+    icmpv6                               frames:5 bytes:394
+    udp                                  frames:2 bytes:776
+      mdns                               frames:1 bytes:107
+      data                               frames:1 bytes:669
+  arp                                    frames:563 bytes:24132
+  ip                                     frames:141036 bytes:10445386
+    udp                                  frames:15 bytes:6571
+      mdns                               frames:1 bytes:87
+      dhcp                               frames:12 bytes:5493
+      data                               frames:2 bytes:991
+    tcp                                  frames:141013 bytes:10437557
+      ftp                                frames:1009 bytes:88491
+        ftp.current-working-directory    frames:1009 bytes:88491
+      ssh                                frames:6258 bytes:653051
+      ftp-data                           frames:4 bytes:3071
+        ftp-data.setup-frame             frames:4 bytes:3071
+          ftp-data.setup-method          frames:4 bytes:3071
+            ftp-data.command             frames:4 bytes:3071
+              ftp-data.command-frame     frames:4 bytes:3071
+                ftp-data.current-working-directory frames:4 bytes:3071
+                  data-text-lines        frames:4 bytes:3071
+      http                               frames:6 bytes:12601
+        data                             frames:1 bytes:2682
+          tcp.segments                   frames:1 bytes:2682
+        image-jfif                       frames:2 bytes:9308
+          tcp.segments                   frames:2 bytes:9308
+    icmp                                 frames:5 bytes:1078
+      data                               frames:1 bytes:370
+    igmp                                 frames:3 bytes:180
+===================================================================

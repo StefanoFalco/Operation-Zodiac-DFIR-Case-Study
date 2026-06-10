@@ -1,0 +1,1 @@
+db0324be3e157be5f372d120487c6dbea61e6f065f9e642fc0d3808ffb755b92  /mnt/host_work/LAB3_OPERATION_ZODIAC/16_notes/step7_stego_passphrase_not_found_yet.txt

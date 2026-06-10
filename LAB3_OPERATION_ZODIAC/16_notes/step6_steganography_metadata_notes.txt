@@ -1,0 +1,33 @@
+STEP 6 - Steganography and Image Metadata Notes
+
+Purpose:
+Analyse ransome.jpg for metadata, visible clues and possible steganographic payloads.
+
+Evidence used:
+- 02_working_copies/ransome.jpg
+
+Generated outputs:
+- 07_steganography/00_ransome_jpg_sha256.txt
+- 07_steganography/01_ransome_jpg_file.txt
+- 07_steganography/04_exiftool_full_metadata.txt
+- 07_steganography/05_exiftool_focused_metadata.txt
+- 07_steganography/06_exiftool_relevant_metadata_grep.txt
+- 07_steganography/07_ransome_strings_focus.txt
+- 07_steganography/08_ransome_xxd_first_512.txt
+- 07_steganography/09_jpeg_comment_marker_search.txt
+- 07_steganography/10_steghide_info.txt
+
+Method:
+1. Verify image hash and file type.
+2. Extract metadata using ExifTool.
+3. Search for attacker handle, author fields, comments and steganography hints.
+4. Inspect readable strings and JPEG comment marker.
+5. Run steghide info without modifying the file.
+6. Visually inspect the image and document visible clues.
+
+Interpretation to complete:
+- If the XMP/pdf Author field contains Zero-Day-Zodiac, this becomes the attacker handle for the OSINT phase.
+- The JPEG comment "Something is HIDEing in the deep..." is a likely hint toward steghide.
+- If steghide reports embedded data, extraction will require a passphrase, likely obtained during OSINT.
+- No extraction is confirmed until the passphrase is identified and documented.
+- No malware was executed during this phase.

@@ -1,0 +1,2 @@
+stream=65609 user=alice pass_frame=133759 response_frame=133764 password=CTF{FTP_S3nd_P141nt3xt_Cr3ds} response=230 Login successful.
+stream=65622 user=alice pass_frame=134158 response_frame=134159 password=CTF{FTP_S3nd_P141nt3xt_Cr3ds} response=230 Login successful.

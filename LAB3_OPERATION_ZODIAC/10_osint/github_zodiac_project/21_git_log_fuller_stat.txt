@@ -1,0 +1,46 @@
+commit 2fb72360f5217822e37de3e63af58e8f18478272
+Author:     Zero-Day-Zodiac <zerodayzodiac@libero.it>
+AuthorDate: 2026-02-23 17:27:56 +0100
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-02-23 17:27:56 +0100
+
+    Data deleted
+
+ assets/js/system-data.js | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+
+commit 5b75edabdaec7d392cd64965ceb956684b6bfd10
+Author:     Zero-Day-Zodiac <zerodayzodiac@libero.it>
+AuthorDate: 2026-02-23 17:26:52 +0100
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-02-23 17:26:52 +0100
+
+    Added css and js for authentication
+
+ assets/css/theme.css     | 445 +++++++++++++++++++++++++++++++++++++++++++++++
+ assets/js/auth-core.js   |  33 ++++
+ assets/js/system-data.js |  18 ++
+ 3 files changed, 496 insertions(+)
+
+commit 43ef2e4f4c24e75de8371b386b4c7df1f6820b5e
+Author:     Zero-Day-Zodiac <zerodayzodiac@libero.it>
+AuthorDate: 2026-02-23 17:25:39 +0100
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-02-23 17:25:39 +0100
+
+    Added HTML files
+
+ index.html  | 103 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ portal.html | 107 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 210 insertions(+)
+
+commit 897e6f552cfc9a9d4e60924b1b6569f1d6420831
+Author:     Zero-Day-Zodiac <zerodayzodiac@libero.it>
+AuthorDate: 2026-02-23 01:48:42 +0100
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-02-23 01:48:42 +0100
+
+    Initial commit
+
+ README.md | 2 ++
+ 1 file changed, 2 insertions(+)

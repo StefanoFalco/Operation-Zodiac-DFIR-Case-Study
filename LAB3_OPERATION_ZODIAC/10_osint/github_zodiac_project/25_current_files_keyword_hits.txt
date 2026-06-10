@@ -1,0 +1,21 @@
+./README.md:2:Private framework for remote system monitoring and target coordination. Work in Progress.
+./assets/css/theme.css:70:@keyframes scanroll {
+./assets/css/theme.css:114:@keyframes frameFlicker {
+./assets/css/theme.css:157:@keyframes alertPulse {
+./assets/css/theme.css:180:input[type="password"],
+./assets/css/theme.css:217:@keyframes blink {
+./assets/css/theme.css:274:  content: attr(data-text);
+./assets/css/theme.css:282:@keyframes glitch {
+./assets/css/theme.css:353:@keyframes statusPulse {
+./assets/js/auth-core.js:1:// Validates the input against system-data.js
+./assets/js/auth-core.js:4:    const inputKey = document.getElementById('key_field').value;
+./assets/js/auth-core.js:9:    if (inputID === MASTER_CONFIG.operator_id && inputKey === MASTER_CONFIG.security_key) {
+./assets/js/system-data.js:11:// Encoded system identity block — do not edit
+./assets/js/system-data.js:19:const RECOVERY_PHRASE = "the_zodiac_is_watching";
+./index.html:44:                <label class="field-label" for="key_field">// Security Key</label>
+./index.html:47:                    <input type="password" id="key_field" placeholder="••••••••••••" autocomplete="off">
+./index.html:51:            <button onclick="validateAccess()" data-text="INITIATE LOGIN">
+./index.html:69:    <script src="assets/js/system-data.js"></script>
+./index.html:70:    <script src="assets/js/auth-core.js"></script>
+./portal.html:89:    <script src="assets/js/system-data.js"></script>
+./portal.html:90:    <script src="assets/js/auth-core.js"></script>

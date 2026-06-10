@@ -1,0 +1,107 @@
+LAB3 OPERATION ZODIAC - Final Case Integrity Package
+Generated at: lun 25 mag 2026, 17:03:00, BST
+
+========== Original evidence SHA-256 ==========
+6059af5abaf493679c0139e8538b41c46ad6efbabf091f96b10d96bc5da3d735  network.pcap
+b391d1b2eccf57e4e7324c879b373862e8ce2fe144913abbeaa2a298f4cb8b94  auth.log
+98931cfa3ca24d1bd21fd29811a5e719dc84fddff483324f4145a6f3e62e8375  syslog
+520648290b3c7547f71f55ad83fea4349ca6c88657d8534b31b1da31549150f2  bash_history.copy
+783fbfd254537153a34160dc9735d60001973550ca5e0f8986fc503ef1cd1bc5  ransomware
+ef6a02bbd1ecb31cf0ed56b1b36e02bd83cf00e1baaf0ca4c89232d14f7c7827  ransome.jpg
+
+========== Confirmed flags ==========
+Flag,Domain,Value,Primary Evidence,Corroboration,Status
+1,Network/FTP,CTF{FTP_S3nd_P141nt3xt_Cr3ds},"PCAP FTP PASS frame 133759 and 230 Login successful frame 133764","Second successful login on stream 65622; decoys rejected by 530 responses",CONFIRMED
+2,FTP Data / Host Pivot,CTF{Bad_B4ckup_Habits_Di3_Hard},"FTP-DATA frame 134238 transferring flag2.txt","FTP control stream 65622 shows SIZE/RETR flag2.txt and 226 Transfer complete; same stream also retrieves id_rsa_backup before SSH public-key login",CONFIRMED
+3,Host/Bash History,CTF{y0u_w1ll_n3v3r_c4tch_m3},"bash_history.copy reconstructed command containing CTF string","Corroborated by auth.log SSH session window and PCAP HTTP downloads observed during same attacker session",CONFIRMED
+4,OSINT/GitHub History,CTF{WH0_V4L1D4T3S_ON_CL1ENT_S1D3},"Git patch history of assets/js/system-data.js reveals deleted Base64 _SYS_BLOCK containing flag","Repository cloned and hashed; commit Data deleted replaced original _SYS_BLOCK with REDACTED; decoded JSON contains operator_id/security_key/flag",CONFIRMED
+5,Malware/Reverse Engineering,CTF{X0R_D3crypt10n_K3y_2026_S3cur3_Log1c},"Derived from ransomware key-material extraction; observed prefix CTF{X0R_D3crypt10n_K3y_2026_S3cur3_Log1c","Disassembly shows XOR transformation using embedded key material; completed flag length is 41 bytes, matching key_B modulo length; closing brace inferred from CTF format",CONFIRMED
+
+========== Open stego item ==========
+STEP 9J-SKIP - Steganography Still Unresolved After Flag 5 Candidates
+
+Context:
+The image ransome.jpg was already confirmed to contain an embedded steghide payload:
+- embedded file: flag_steghide.txt
+- encrypted: rijndael-128, cbc
+- compressed: yes
+
+Previous passphrase attempts:
+1. OSINT-derived candidates from Zero-Day-Zodiac profile data.
+2. GitHub-derived candidates from Zodiac-Project.
+3. Malware-derived candidates from XOR key-material analysis.
+4. Flag-5-derived candidates based on the inferred malware reverse-engineering flag.
+
+Current result:
+No successful steghide extraction was obtained from the tested candidate sets.
+
+Interpretation:
+The steganographic payload is confirmed, but the correct passphrase has not been identified.
+The item remains unresolved/open.
+
+Decision:
+Do not register a steganography flag.
+Do not perform blind brute force.
+Continue with final timeline and report preparation, while documenting stego as an unresolved artefact.
+
+Safety:
+No malware was executed.
+No login/contact/interaction with external profiles was performed beyond passive OSINT.
+
+========== Final malware notes ==========
+STEP 9 - Final Malware Reverse Engineering Notes
+
+Purpose:
+Document the final static reverse-engineering findings for the ransomware binary.
+
+Safety:
+The ransomware was never executed in CAINE.
+Analysis was performed through static inspection only:
+- strings
+- readelf
+- objdump
+- Python extraction of key material
+- controlled parsing of binary sections
+
+Main behavioural findings:
+- The binary obtains the current user through getenv("USER").
+- It builds a file enumeration command using find.
+- It uses popen to execute the enumeration.
+- It reads file paths with fgets.
+- It strips newline characters with strcspn.
+- It skips paths containing the string "ransomware".
+- It opens files and processes their bytes through fread/fwrite.
+- The file transformation is XOR-based and byte-oriented.
+
+Encryption finding:
+The routine is symmetric and reversible.
+XOR encryption is self-inverse, meaning that applying the same transformation again can recover the original content if the same key material and indexing are used.
+
+Key-material finding:
+Static reverse engineering identified embedded key material used by the XOR routine.
+
+Derived malware flag:
+CTF{X0R_D3crypt10n_K3y_2026_S3cur3_Log1c}
+
+Evidence note:
+The key-material extraction produced a coherent CTF-like prefix:
+CTF{X0R_D3crypt10n_K3y_2026_S3cur3_Log1c
+
+The final closing brace is inferred from:
+- the expected CTF flag grammar;
+- the semantic completeness of the candidate;
+- the key-length relationship observed in the reverse-engineered routine.
+
+Operational impact:
+The victim's files can likely be recovered without paying the ransom, because the ransomware contains both the transformation logic and the embedded key material needed for decryption.
+
+Steganography status:
+Flag-5-derived passphrase candidates were tested against ransome.jpg, but extraction still failed.
+Therefore, the steganographic payload remains confirmed but unresolved.
+No steganography flag is registered at this stage.
+
+========== Final timeline SHA-256 ==========
+96c9513a04561f62faa0069c1904ea9ccce99ec162b927794e50e52c715efe01  /mnt/host_work/LAB3_OPERATION_ZODIAC/11_timeline/final_incident_timeline.csv
+
+========== Final evidence summary SHA-256 ==========
+69b07a8cc873a57fa55dbf463c92822653751f1b579ea131fbaaee6c9b019ddf  /mnt/host_work/LAB3_OPERATION_ZODIAC/14_report/final_evidence_summary.txt

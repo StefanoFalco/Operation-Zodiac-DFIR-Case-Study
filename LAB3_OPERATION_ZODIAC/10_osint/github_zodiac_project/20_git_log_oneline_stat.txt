@@ -1,0 +1,15 @@
+2fb7236 (HEAD -> main, origin/main, origin/HEAD) Data deleted
+ assets/js/system-data.js | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+5b75eda Added css and js for authentication
+ assets/css/theme.css     | 445 +++++++++++++++++++++++++++++++++++++++++++++++
+ assets/js/auth-core.js   |  33 ++++
+ assets/js/system-data.js |  18 ++
+ 3 files changed, 496 insertions(+)
+43ef2e4 Added HTML files
+ index.html  | 103 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ portal.html | 107 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 210 insertions(+)
+897e6f5 Initial commit
+ README.md | 2 ++
+ 1 file changed, 2 insertions(+)

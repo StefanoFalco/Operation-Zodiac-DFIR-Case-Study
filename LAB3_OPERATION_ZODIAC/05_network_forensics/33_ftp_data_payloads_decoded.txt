@@ -1,0 +1,81 @@
+STEP 4 - Decoded FTP-DATA Payloads
+==================================
+
+------------------------------------------------------------
+Frame: 134186
+TCP stream: 65623
+Direction: 192.168.1.92:42637 -> 192.168.1.90:54014
+Info: 
+Saved as: /mnt/host_work/LAB3_OPERATION_ZODIAC/05_network_forensics/ftp_data_payload_bins/frame_134186_stream_65623_192.168.1.92_42637_to_192.168.1.90_54014.bin
+Decoded payload:
+drwxr-x---    8 1001     1001         4096 Feb 23 18:06 .
+drwxr-xr-x    4 0        0            4096 Feb 20 11:18 ..
+-rw-------    1 1001     1001          275 Feb 23 18:17 .bash_history
+-rw-r--r--    1 1001     1001          220 Feb 20 11:18 .bash_logout
+-rw-r--r--    1 1001     1001         3771 Feb 20 11:18 .bashrc
+drwx------    2 1001     1001         4096 Feb 22 01:01 .cache
+drwx------    3 1001     1001         4096 Feb 23 18:06 .config
+drwx------    4 1001     1001         4096 Feb 23 18:06 .local
+-rw-r--r--    1 1001     1001          807 Feb 20 11:18 .profile
+drwx------    2 1001     1001         4096 Feb 22 00:55 .ssh
+-rw-r--r--    1 0        0              32 Feb 22 12:36 flag2.txt
+-rw-------    1 1001     1001         1823 Feb 22 00:58 id_rsa_backup
+drwxrwxr-x    2 1001     1001         4096 Feb 23 18:09 reports
+drwx------    4 1001     1001         4096 Feb 22 01:01 snap
+
+------------------------------------------------------------
+Frame: 134200
+TCP stream: 65624
+Direction: 192.168.1.92:63582 -> 192.168.1.90:57434
+Info: 
+Saved as: /mnt/host_work/LAB3_OPERATION_ZODIAC/05_network_forensics/ftp_data_payload_bins/frame_134200_stream_65624_192.168.1.92_63582_to_192.168.1.90_57434.bin
+Decoded payload:
+flag2.txt
+id_rsa_backup
+reports
+snap
+
+------------------------------------------------------------
+Frame: 134218
+TCP stream: 65625
+Direction: 192.168.1.92:41147 -> 192.168.1.90:51500
+Info: 
+Saved as: /mnt/host_work/LAB3_OPERATION_ZODIAC/05_network_forensics/ftp_data_payload_bins/frame_134218_stream_65625_192.168.1.92_41147_to_192.168.1.90_51500.bin
+Decoded payload:
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAABFwAAAAdzc2gtcn
+NhAAAAAwEAAQAAAQEA9izhQFtm+ZQNBPJ+HQrLkC28UkYtYxlBS99/dbx6KE8MFt7lnaJ6
+45t5NkRH19GUuJ73XQb+sAt0Uij/9IgsbrxPc1U3bPpqKRbvS3ph1c/jfRgR7c+u+n1gSA
+il8Wxy+uH5/fPG3d/QTZRZdHdNuVmzK+2wadXESaUXj6e08JJmRhZQE6BKQnAbcRhF6QFq
+Wv1l9sSJ8gv9ZYmzKQKPSH6l6YpGR0ykhVt4ziDtfd4ppmkiPQN5JpIQbwT5dX51ZgeMko
+tCVagD/1HbiiNlxbuhPL88AtnUMkzuismoeIHv7tTpZdGZZfip5f4rd6i1l0x0P0iUbfLx
+3my+KrlBVQAAA8h3kuh5d5LoeQAAAAdzc2gtcnNhAAABAQD2LOFAW2b5lA0E8n4dCsuQLb
+xSRi1jGUFL3391vHooTwwW3uWdonrjm3k2REfX0ZS4nvddBv6wC3RSKP/0iCxuvE9zVTds
++mopFu9LemHVz+N9GBHtz676fWBICKXxbHL64fn988bd39BNlFl0d025WbMr7bBp1cRJpR
+ePp7TwkmZGFlAToEpCcBtxGEXpAWpa/WX2xInyC/1libMpAo9IfqXpikZHTKSFW3jOIO19
+3immaSI9A3kmkhBvBPl1fnVmB4ySi0JVqAP/UduKI2XFu6E8vzwC2dQyTO6Kyah4ge/u1O
+ll0Zll+Knl/it3qLWXTHQ/SJRt8vHebL4quUFVAAAAAwEAAQAAAQBpPlKmYu0pMgRG4yzL
+WbwhTYw/WEU7IqbpuwkQ2p0W8oRmmrBrrfT/rY4qhxJ3z9/W9g8mtEDaHmuCXIjgj/7+8H
+6+/eWOL5iHLIjtKcr9z7yf1FSF6M4TxNoOsbPP/N9DJqzrxvZ0EKVLJWsBAag234Rb+Wf8
+NymNmojyH26ZkgaB1F0airGr5zhlGaCqQHeh+GKvTelGAfedFT9cPkMetZMMhSSK2LoP6O
+it+gT8Qx2sjnLoWwh8wNUrQXNer31mhTsEEPTrKAbugoxRmpAeuiQficeGpri7CJu/TbNM
+7g225r7WaJsDfZRUHa3FHW+l1XrtywkVAdv5fy7+LmnZAAAAgHxyd04Tj/0i+FMrFGxD5y
+CNQhj709VYxGcwMHiVpArOwXUBxX0vQKtdKyG57Kl10XtBxPEz6eoork47JzkfZvNBifoY
+XybgbXryXxWEHcOgBP35RR1hERBNEv2jPZBmY17LIF2UsfzZ5GoDzCDmHlkhWU/65Csu+D
+TlBWb9StfhAAAAgQD90A66bd1DBF5lfK/lEBL3Z0H8VU0bp6OkXI1x8vPDBev7oktpnkVh
+ZanSxWu+Gw/UFl11R574CRdfl0jFoBHlo+7mLRBOYZlClQYlmECfeWdFj2NgOc7G9orx9U
+B4xaUadwHy/yjEFzXOm6X/7rM4iC+4wuU7dkWewYVzFYZWUwAAAIEA+Ev5KGptmHXQnb0g
+9z5EvWDBIFreZjuKHx2Edv8AdWnM/3PQYtiaKIeEiwRaJ1fEgN/+Oxq6Etob/u0zj/OWJv
+5STv+aaWYrf+qaHeLD5OUwWcLnm60i9a42sgJFYmc23SJoSA6MKqobd/4RnYVPt+hqeysN
+DMPAijb89jS+xLcAAAAMcm9vdEBvc2JveGVzAQIDBAUGBw==
+-----END OPENSSH PRIVATE KEY-----
+
+------------------------------------------------------------
+Frame: 134238
+TCP stream: 65626
+Direction: 192.168.1.92:27425 -> 192.168.1.90:51786
+Info: 
+Saved as: /mnt/host_work/LAB3_OPERATION_ZODIAC/05_network_forensics/ftp_data_payload_bins/frame_134238_stream_65626_192.168.1.92_27425_to_192.168.1.90_51786.bin
+Decoded payload:
+CTF{Bad_B4ckup_Habits_Di3_Hard}
+

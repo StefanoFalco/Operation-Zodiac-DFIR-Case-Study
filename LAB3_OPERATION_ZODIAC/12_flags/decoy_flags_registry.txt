@@ -1,0 +1,11 @@
+Known FTP decoy flags rejected because associated with FTP response 530 Login incorrect:
+
+CTF{H4h4_N1ce_Try_But_N0}
+CTF{Th1s_Is_A_F4k3_Fl4g}
+CTF{Y0u_Ar3_Cl0s3_But_Wr0ng}
+CTF{D0nt_Trust_Ev3ry_Fl4g}
+CTF{I_Am_Just_A_D3c0y}
+
+Note:
+A flag-looking string is not accepted unless it is supported by protocol behaviour.
+For FTP credentials, response 230 means successful login; response 530 means rejected credential.

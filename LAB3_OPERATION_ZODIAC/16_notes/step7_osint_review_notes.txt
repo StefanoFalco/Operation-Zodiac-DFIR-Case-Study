@@ -1,0 +1,31 @@
+STEP 7 - OSINT Review Notes
+
+Input files reviewed:
+- 10_osint/54_osint_findings_summary.txt
+- 10_osint/55_candidate_profile_urls.txt
+
+Method:
+1. Preserve the raw Maigret/Sherlock outputs.
+2. Hash all generated OSINT output files.
+3. Do not treat every URL as evidence.
+4. Prioritise entries marked as Claimed or explicitly shown as found by the tools.
+5. Treat Available, 404, Unknown, Illegal and generic endpoints as low-value or non-confirmatory unless manual review proves otherwise.
+6. Manually review only the most relevant profiles.
+7. For every useful public profile, collect:
+   - screenshot with visible URL;
+   - timestamp;
+   - visible username;
+   - visible profile fields;
+   - possible passphrase clues;
+   - SHA-256 of screenshot.
+8. No login, no contact, no interaction with the subject.
+
+Preliminary relevant OSINT findings:
+- The handle under investigation is Zero-Day-Zodiac.
+- The report highlights GitHub, GitHub Gist, Replit, GeeksforGeeks and gcup.ru as high-priority claimed/found accounts.
+- Sherlock/Maigret also surface BoardGameGeek, TikTok and YouTube, but these require manual verification.
+- The Maigret summary contains an extended profile field: Fullname: Oleg.
+- Oleg is therefore a high-value candidate term for passphrase testing, but it must be linked to the manually reviewed OSINT evidence in the report.
+
+Important limitation:
+Automated OSINT tools can generate false positives. A 200 HTTP response or an Available status is not sufficient by itself to prove that the account belongs to the investigated handle.

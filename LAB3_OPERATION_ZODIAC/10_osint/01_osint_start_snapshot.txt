@@ -1,0 +1,5 @@
+OSINT phase started at: dom 24 mag 2026, 17:43:55, BST
+Investigator user: caine
+Hostname: caine
+Handle: Zero-Day-Zodiac
+Case root: /mnt/host_work/LAB3_OPERATION_ZODIAC

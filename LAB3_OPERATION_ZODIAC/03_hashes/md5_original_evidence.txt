@@ -1,0 +1,6 @@
+f2e353df8ec1e5f25b9a2a1d03b0cdc2  network.pcap
+f4fe0603d8fceb5145100d743bfd2eb0  auth.log
+41d3f16338e6eb4d817302c54451b2cb  syslog
+b89454538b8b337804090e1088e5a645  bash_history.copy
+ccd6ebca56c908ebdbfae31a4b286e03  ransomware
+772e76f70c30184700aad1739e582011  ransome.jpg

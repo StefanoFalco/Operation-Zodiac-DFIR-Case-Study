@@ -1,0 +1,37 @@
+Collecting sherlock-project
+  Downloading sherlock_project-0.16.0-py3-none-any.whl.metadata (3.0 kB)
+Requirement already satisfied: PySocks<2.0.0,>=1.7.0 in /home/caine/LAB3_OSINT_VENV/lib/python3.12/site-packages (from sherlock-project) (1.7.1)
+Requirement already satisfied: certifi>=2019.6.16 in /home/caine/LAB3_OSINT_VENV/lib/python3.12/site-packages (from sherlock-project) (2026.5.20)
+Requirement already satisfied: colorama<0.5.0,>=0.4.1 in /home/caine/LAB3_OSINT_VENV/lib/python3.12/site-packages (from sherlock-project) (0.4.6)
+Collecting openpyxl<4.0.0,>=3.0.10 (from sherlock-project)
+  Downloading openpyxl-3.1.5-py2.py3-none-any.whl.metadata (2.5 kB)
+Collecting pandas<3.0.0,>=2.2.1 (from sherlock-project)
+  Downloading pandas-2.3.3-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (91 kB)
+Requirement already satisfied: requests<3.0.0,>=2.22.0 in /home/caine/LAB3_OSINT_VENV/lib/python3.12/site-packages (from sherlock-project) (2.34.2)
+Requirement already satisfied: requests-futures<2.0.0,>=1.0.0 in /home/caine/LAB3_OSINT_VENV/lib/python3.12/site-packages (from sherlock-project) (1.0.2)
+Requirement already satisfied: stem<2.0.0,>=1.8.0 in /home/caine/LAB3_OSINT_VENV/lib/python3.12/site-packages (from sherlock-project) (1.8.2)
+Collecting et-xmlfile (from openpyxl<4.0.0,>=3.0.10->sherlock-project)
+  Downloading et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)
+Collecting numpy>=1.26.0 (from pandas<3.0.0,>=2.2.1->sherlock-project)
+  Downloading numpy-2.4.6-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Requirement already satisfied: python-dateutil>=2.8.2 in /home/caine/LAB3_OSINT_VENV/lib/python3.12/site-packages (from pandas<3.0.0,>=2.2.1->sherlock-project) (2.9.0.post0)
+Collecting pytz>=2020.1 (from pandas<3.0.0,>=2.2.1->sherlock-project)
+  Downloading pytz-2026.2-py2.py3-none-any.whl.metadata (22 kB)
+Collecting tzdata>=2022.7 (from pandas<3.0.0,>=2.2.1->sherlock-project)
+  Downloading tzdata-2026.2-py2.py3-none-any.whl.metadata (1.4 kB)
+Requirement already satisfied: charset_normalizer<4,>=2 in /home/caine/LAB3_OSINT_VENV/lib/python3.12/site-packages (from requests<3.0.0,>=2.22.0->sherlock-project) (3.4.7)
+Requirement already satisfied: idna<4,>=2.5 in /home/caine/LAB3_OSINT_VENV/lib/python3.12/site-packages (from requests<3.0.0,>=2.22.0->sherlock-project) (3.16)
+Requirement already satisfied: urllib3<3,>=1.26 in /home/caine/LAB3_OSINT_VENV/lib/python3.12/site-packages (from requests<3.0.0,>=2.22.0->sherlock-project) (2.7.0)
+Requirement already satisfied: six>=1.5 in /home/caine/LAB3_OSINT_VENV/lib/python3.12/site-packages (from python-dateutil>=2.8.2->pandas<3.0.0,>=2.2.1->sherlock-project) (1.17.0)
+Downloading sherlock_project-0.16.0-py3-none-any.whl (36 kB)
+Downloading openpyxl-3.1.5-py2.py3-none-any.whl (250 kB)
+Downloading pandas-2.3.3-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.4/12.4 MB 1.1 MB/s  0:00:11
+Downloading numpy-2.4.6-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.6/16.6 MB 1.1 MB/s  0:00:15
+Downloading pytz-2026.2-py2.py3-none-any.whl (510 kB)
+Downloading tzdata-2026.2-py2.py3-none-any.whl (349 kB)
+Downloading et_xmlfile-2.0.0-py3-none-any.whl (18 kB)
+Installing collected packages: pytz, tzdata, numpy, et-xmlfile, pandas, openpyxl, sherlock-project
+
+Successfully installed et-xmlfile-2.0.0 numpy-2.4.6 openpyxl-3.1.5 pandas-2.3.3 pytz-2026.2 sherlock-project-0.16.0 tzdata-2026.2

@@ -1,0 +1,29 @@
+GitHub Zodiac-Project - High Value Findings
+
+Repository:
+https://github.com/Zero-Day-Zodiac/Zodiac-Project
+
+Relevant commit:
+2fb72360f5217822e37de3e63af58e8f18478272 - Data deleted
+
+Finding 1:
+The current system-data.js file contains:
+RECOVERY_PHRASE = "the_zodiac_is_watching"
+
+Finding 2:
+The Git patch history shows that the commit "Data deleted" replaced a Base64 encoded _SYS_BLOCK value with "REDACTED".
+
+Decoded _SYS_BLOCK content:
+{
+  "operator_id": "zerodayzodiac@libero.it",
+  "security_key": "AldoVince2026!",
+  "access_level": 9,
+  "region": "EU-SOUTH",
+  "flag": "CTF{WH0_V4L1D4T3S_ON_CL1ENT_S1D3}"
+}
+
+Interpretation:
+- The client-side authentication data was stored in JavaScript and later redacted.
+- Git history still preserves the deleted sensitive data.
+- The decoded CTF string is a confirmed OSINT/GitHub-history flag candidate.
+- The RECOVERY_PHRASE is a high-confidence steghide passphrase candidate.

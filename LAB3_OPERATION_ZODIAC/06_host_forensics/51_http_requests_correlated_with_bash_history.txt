@@ -1,0 +1,4 @@
+frame.number|frame.time|ip.src|tcp.srcport|ip.dst|tcp.dstport|http.request.method|http.host|http.request.uri|http.user_agent
+136011|Feb 23, 2026 23:30:47.827724000 GMT|192.168.1.92|45482|192.168.1.90|80|GET|192.168.1.90|/ransomware|Wget/1.24.5
+140336|Feb 23, 2026 23:33:04.750784000 GMT|192.168.1.92|35676|192.168.1.90|80|GET|192.168.1.90|/ransome.jpg|Wget/1.24.5
+141291|Feb 23, 2026 23:33:26.462363000 GMT|192.168.1.92|60162|192.168.1.90|80|GET|192.168.1.90|/ransome.jpg|Wget/1.24.5

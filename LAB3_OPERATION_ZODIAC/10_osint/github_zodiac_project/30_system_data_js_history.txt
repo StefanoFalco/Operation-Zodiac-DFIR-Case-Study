@@ -1,0 +1,21 @@
+commit 2fb72360f5217822e37de3e63af58e8f18478272
+Author:     Zero-Day-Zodiac <zerodayzodiac@libero.it>
+AuthorDate: 2026-02-23 17:27:56 +0100
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-02-23 17:27:56 +0100
+
+    Data deleted
+
+ assets/js/system-data.js | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+
+commit 5b75edabdaec7d392cd64965ceb956684b6bfd10
+Author:     Zero-Day-Zodiac <zerodayzodiac@libero.it>
+AuthorDate: 2026-02-23 17:26:52 +0100
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-02-23 17:26:52 +0100
+
+    Added css and js for authentication
+
+ assets/js/system-data.js | 18 ++++++++++++++++++
+ 1 file changed, 18 insertions(+)

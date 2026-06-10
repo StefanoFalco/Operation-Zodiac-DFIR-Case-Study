@@ -1,0 +1,14 @@
+STEP 8 - Recovery After VM Freeze
+
+The VM became unresponsive before completing STEP 8B.
+The VM was rebooted and the case directory was remounted from the VirtualBox shared folder.
+
+Recovery actions:
+- Shared folders remounted.
+- Original evidence SHA-256 hashes verified.
+- Malware static-analysis copy recreated.
+- Execute permission removed from ransomware_static_copy.
+- Static analysis will resume from STEP 8B.
+
+No malware execution was performed before the freeze.
+Recovery timestamp: lun 25 mag 2026, 15:41:09, BST

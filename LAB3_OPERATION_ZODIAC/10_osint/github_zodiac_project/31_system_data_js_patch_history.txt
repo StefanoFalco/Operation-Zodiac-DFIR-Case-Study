@@ -1,0 +1,57 @@
+commit 2fb72360f5217822e37de3e63af58e8f18478272
+Author: Zero-Day-Zodiac <zerodayzodiac@libero.it>
+Date:   Mon Feb 23 17:27:56 2026 +0100
+
+    Data deleted
+
+diff --git a/assets/js/system-data.js b/assets/js/system-data.js
+index a4360ca..aeb6697 100644
+--- a/assets/js/system-data.js
++++ b/assets/js/system-data.js
+@@ -9,10 +9,11 @@ const SYS_VERSION = "2.0.4-LTS";
+ const DEBUG_LOGS = true;
+ 
+ // Encoded system identity block — do not edit
+-const _SYS_BLOCK = "eyJvcGVyYXRvcl9pZCI6Inplcm9kYXl6b2RpYWNAbGliZXJvLml0Iiwic2VjdXJpdHlfa2V5IjoiQWxkb1ZpbmNlMjAyNiEiLCJhY2Nlc3NfbGV2ZWwiOjksInJlZ2lvbiI6IkVVLVNPVVRIIiwiZmxhZyI6IkNURntXSDBfVjRMMUQ0VDNTX09OX0NMMUVOVF9TMUQzfSJ9";
++const _SYS_BLOCK = "REDACTED";
+ 
+ // Decode and initialize master config at runtime
+ const MASTER_CONFIG = JSON.parse(atob(_SYS_BLOCK));
+ 
+ const UI_COLORS = ["#00ff00", "#000000", "#ff0000"];
+-const RECOVERY_PHRASE = "the_zodiac_is_watching";
+\ No newline at end of file
++
++const RECOVERY_PHRASE = "the_zodiac_is_watching";
+
+commit 5b75edabdaec7d392cd64965ceb956684b6bfd10
+Author: Zero-Day-Zodiac <zerodayzodiac@libero.it>
+Date:   Mon Feb 23 17:26:52 2026 +0100
+
+    Added css and js for authentication
+
+diff --git a/assets/js/system-data.js b/assets/js/system-data.js
+new file mode 100644
+index 0000000..a4360ca
+--- /dev/null
++++ b/assets/js/system-data.js
+@@ -0,0 +1,18 @@
++/**
++ * Internal System Configuration
++ * @project: Zodiac
++ * @version: 2.0.4-LTS
++ * @warning: Do not modify hardcoded values
++ */
++
++const SYS_VERSION = "2.0.4-LTS";
++const DEBUG_LOGS = true;
++
++// Encoded system identity block — do not edit
++const _SYS_BLOCK = "eyJvcGVyYXRvcl9pZCI6Inplcm9kYXl6b2RpYWNAbGliZXJvLml0Iiwic2VjdXJpdHlfa2V5IjoiQWxkb1ZpbmNlMjAyNiEiLCJhY2Nlc3NfbGV2ZWwiOjksInJlZ2lvbiI6IkVVLVNPVVRIIiwiZmxhZyI6IkNURntXSDBfVjRMMUQ0VDNTX09OX0NMMUVOVF9TMUQzfSJ9";
++
++// Decode and initialize master config at runtime
++const MASTER_CONFIG = JSON.parse(atob(_SYS_BLOCK));
++
++const UI_COLORS = ["#00ff00", "#000000", "#ff0000"];
++const RECOVERY_PHRASE = "the_zodiac_is_watching";
+\ No newline at end of file

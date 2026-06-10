@@ -1,0 +1,27 @@
+STEP 7 - Steghide Passphrase Status
+
+The image ransome.jpg was confirmed to contain an embedded file:
+- embedded file: flag_steghide.txt
+- size: 33 bytes
+- encrypted: rijndael-128, cbc
+- compressed: yes
+
+OSINT identified several candidate passphrases from:
+- GitHub README/profile information
+- Zodiac-Project repository files
+- Git history
+- decoded _SYS_BLOCK values
+- public profile attributes
+
+Tested candidate groups:
+- Initial candidates from handle and public OSINT
+- GitHub-derived candidates including RECOVERY_PHRASE, security_key, trace ID, project strings, location/name clues
+
+Current status:
+No successful steghide extraction yet.
+
+Interpretation:
+The steganographic payload is confirmed, but the correct passphrase has not yet been identified.
+This item remains open and should be revisited after additional evidence is recovered, especially from malware static analysis or other flags.
+
+No malware was executed during this phase.

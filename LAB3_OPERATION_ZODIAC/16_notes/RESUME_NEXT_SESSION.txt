@@ -1,0 +1,40 @@
+LAB3_OPERATION_ZODIAC - Resume Notes
+
+Completed phases:
+1. Shared folders restored and mounted:
+   - /mnt/host_images as evidence source
+   - /mnt/host_work as working area
+
+2. Evidence intake completed:
+   - Artefacts copied into 01_original_evidence
+   - Working copies created in 02_working_copies
+   - SHA-256 hashes computed
+   - Initial chain of custody created
+   - Non-invasive file identification completed
+
+3. Initial PCAP survey completed:
+   - capinfos
+   - protocol hierarchy
+   - IP endpoints
+   - TCP/UDP conversations
+   - FTP/SSH/HTTP focus
+   - Wireshark screenshots collected
+
+4. FTP brute-force analysis completed:
+   - FTP USER/PASS extraction
+   - Successful and failed logins parsed
+   - Flag 1 identified
+   - Decoy flags documented
+   - auth.log correlation started
+
+Current confirmed finding:
+- Flag 1: CTF{FTP_S3nd_P141nt3xt_Cr3ds}
+- Valid because it is associated with FTP response code 230 Login successful for user alice.
+- Decoy CTF-like passwords associated with 530 Login incorrect were rejected.
+
+Next phase:
+STEP 4 - FTP post-authentication reconstruction:
+- Analyse successful FTP stream 65622.
+- Identify MDTM id_rsa_backup.
+- Extract/confirm flag2.txt from FTP data channel.
+- Document FTP data transfer and relation to later SSH public key login.

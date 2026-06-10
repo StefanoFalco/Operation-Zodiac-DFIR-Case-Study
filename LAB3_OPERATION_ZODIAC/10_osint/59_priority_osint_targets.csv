@@ -1,0 +1,10 @@
+Priority,Platform,URL,Source,Reason,Manual_Status,Notes
+HIGH,GitHub,https://github.com/Zero-Day-Zodiac,Maigret/Sherlock,Claimed/found by automated username search,TO_REVIEW,
+HIGH,GitHub Gist,https://gist.github.com/Zero-Day-Zodiac,Maigret,Claimed by automated username search,TO_REVIEW,
+HIGH,Replit,https://replit.com/@Zero-Day-Zodiac,Maigret,Claimed by automated username search,TO_REVIEW,
+HIGH,GeeksforGeeks,https://auth.geeksforgeeks.org/user/Zero-Day-Zodiac,Maigret,Claimed by automated username search,TO_REVIEW,
+HIGH,gcup.ru,http://gcup.ru/index/8-0-Zero-Day-Zodiac,Maigret,Claimed by automated username search,TO_REVIEW,
+MEDIUM,BoardGameGeek,https://boardgamegeek.com/user/Zero-Day-Zodiac,Sherlock,Found-like line; requires manual confirmation,TO_REVIEW,
+MEDIUM,TikTok,https://www.tiktok.com/@Zero-Day-Zodiac,Sherlock/Maigret,Found-like line; requires manual confirmation,TO_REVIEW,
+MEDIUM,YouTube,https://www.youtube.com/@Zero-Day-Zodiac,Sherlock/Maigret,Found-like line; requires manual confirmation,TO_REVIEW,
+LOW,Discord,https://discord.com,Maigret,Generic endpoint; not enough as public profile evidence,LOW_VALUE,

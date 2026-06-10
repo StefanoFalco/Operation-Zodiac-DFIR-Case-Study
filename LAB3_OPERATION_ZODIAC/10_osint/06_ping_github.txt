@@ -1,0 +1,1 @@
+ping: github.com: Temporary failure in name resolution

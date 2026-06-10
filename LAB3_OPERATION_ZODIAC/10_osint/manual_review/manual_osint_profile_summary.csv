@@ -1,0 +1,10 @@
+Platform,URL,Manual_Status,Relevant_Findings,Assessment
+GitHub,https://github.com/Zero-Day-Zodiac,CONFIRMED_RELEVANT,"Public profile and public repository Zodiac-Project; README contains role, year, location and personal log; repository contains assets/js with auth-core.js and system-data.js",High-value OSINT source
+GitHub Repository,https://github.com/Zero-Day-Zodiac/Zodiac-Project,CONFIRMED_RELEVANT,"Public project; visible files README.md index.html portal.html assets/css/theme.css assets/js/auth-core.js assets/js/system-data.js; commit message Data deleted",Must clone and analyse locally
+GitHub Gist,https://gist.github.com/Zero-Day-Zodiac,LOW_VALUE,"Profile exists but no public gists",Corroborates handle existence only
+gcup.ru,http://gcup.ru/index/8-0-Zero-Day-Zodiac,PARTIALLY_RELEVANT,"Profile page shows user Zero, name Oleg, country Belarus/Bielorussia",Useful for passphrase candidates but not enough alone
+BoardGameGeek,https://boardgamegeek.com/user/Zero-Day-Zodiac,NEGATIVE,"Search page did not show a useful matched user profile",Not useful
+YouTube,https://www.youtube.com/@Zero-Day-Zodiac,NEGATIVE,"Page not available",Not useful
+TikTok,https://www.tiktok.com/@Zero-Day-Zodiac,NEGATIVE,"No useful correspondence observed",Not useful
+GeeksForGeeks,https://auth.geeksforgeeks.org/user/Zero-Day-Zodiac,INCONCLUSIVE,"The visible page shows generic search/mentor results, not a clear public profile for the handle",Do not use as strong evidence
+Replit,https://replit.com/@Zero-Day-Zodiac,INCONCLUSIVE,"Access flow requested login/OAuth/verification; no passive public profile evidence collected",Do not authorize or interact

@@ -1,0 +1,19 @@
+STEP 1 - Evidence Intake Notes
+
+The six artefacts were received from the read-only shared folder /mnt/host_images and copied into the case folder.
+
+Artefacts:
+- network.pcap
+- auth.log
+- syslog
+- bash_history.copy
+- ransomware
+- ransome.jpg
+
+The filename ransome.jpg was preserved exactly as received. It was not corrected to ransom.jpg because filename anomalies may be forensically relevant.
+
+The ransomware artefact was not executed during this phase. Only non-invasive identification and hashing were performed.
+
+SHA-256 hashes were computed before analysis and recorded in 03_hashes/sha256_original_evidence.txt.
+
+Working copies were created in 02_working_copies for subsequent analysis.

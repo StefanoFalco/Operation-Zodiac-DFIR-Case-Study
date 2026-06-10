@@ -1,0 +1,29 @@
+﻿# OS files
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.bundle
+
+# Raw forensic evidence intentionally excluded from public repo
+01_original_evidence/
+02_working_copies/
+*.pcap
+
+# Executable or binary artefacts intentionally excluded
+ransomware
+ransomware_static_copy
+*.bin
+*.exe
+*.dll
+*.so
+*.elf
+
+# Temporary files
+*.tmp
+*.bak

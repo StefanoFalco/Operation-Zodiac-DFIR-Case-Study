@@ -1,0 +1,7 @@
+[File]          Comment                         : Something is HIDEing in the deep...
+[XMP-x]         XMPToolkit                      : Image::ExifTool 13.44
+[XMP-pdf]       Author                          : Zero-Day-Zodiac
+[JFIF]          JFIFVersion                     : 1.01
+[JFIF]          ResolutionUnit                  : None
+[JFIF]          XResolution                     : 1
+[JFIF]          YResolution                     : 1

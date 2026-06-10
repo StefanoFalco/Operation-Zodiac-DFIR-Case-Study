@@ -1,0 +1,29 @@
+Internet Systems Consortium DHCP Client 4.4.3-P1
+Copyright 2004-2022 Internet Systems Consortium.
+All rights reserved.
+For info, please visit https://www.isc.org/software/dhcp/
+
+Listening on LPF/enp0s3/08:00:27:83:56:21
+Sending on   LPF/enp0s3/08:00:27:83:56:21
+Sending on   Socket/fallback
+xid: warning: no netdev with useable HWADDR found for seed's uniqueness enforcement
+xid: rand init seed (0x6a6b4184) built using gethostid
+DHCPDISCOVER on enp0s3 to 255.255.255.255 port 67 interval 3 (xid=0x53893a3e)
+DHCPOFFER of 192.168.56.101 from 192.168.56.100
+DHCPREQUEST for 192.168.56.101 on enp0s3 to 255.255.255.255 port 67 (xid=0x3e3a8953)
+DHCPACK of 192.168.56.101 from 192.168.56.100 (xid=0x53893a3e)
+bound to 192.168.56.101 -- renewal in 253 seconds.
+Internet Systems Consortium DHCP Client 4.4.3-P1
+Copyright 2004-2022 Internet Systems Consortium.
+All rights reserved.
+For info, please visit https://www.isc.org/software/dhcp/
+
+Listening on LPF/enp0s8/08:00:27:64:b2:da
+Sending on   LPF/enp0s8/08:00:27:64:b2:da
+Sending on   Socket/fallback
+xid: warning: no netdev with useable HWADDR found for seed's uniqueness enforcement
+xid: rand init seed (0x6a6b4184) built using gethostid
+DHCPREQUEST for 10.0.3.15 on enp0s8 to 255.255.255.255 port 67 (xid=0x3e3a8953)
+DHCPACK of 10.0.3.15 from 10.0.3.2 (xid=0x53893a3e)
+Error: ipv4: Address already assigned.
+bound to 10.0.3.15 -- renewal in 36423 seconds.

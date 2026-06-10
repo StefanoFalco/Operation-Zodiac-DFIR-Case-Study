@@ -1,0 +1,32 @@
+STEP 4 - FTP Post-Authentication Reconstruction and Flag 2 Notes
+
+Purpose:
+Reconstruct the attacker's activity after the successful FTP login and identify any file transferred through the FTP data channel.
+
+Evidence used:
+- 02_working_copies/network.pcap
+- 02_working_copies/auth.log
+
+Generated outputs:
+- 05_network_forensics/30_successful_ftp_streams_reconstruction.txt
+- 05_network_forensics/31_ftp_post_auth_relevant_commands.tsv
+- 05_network_forensics/32_ftp_data_frames_raw.tsv
+- 05_network_forensics/33_ftp_data_payloads_decoded.txt
+- 05_network_forensics/34_ftp_data_ctf_candidates.txt
+- 05_network_forensics/35_ssh_initial_handshake_packets.tsv
+- 06_host_forensics/30_authlog_ssh_alice_correlation.txt
+
+Method:
+1. Start from the two successful FTP logins identified in Step 3.
+2. Reconstruct the successful FTP control streams.
+3. Identify post-authentication FTP commands such as MDTM, SIZE, EPSV and RETR.
+4. Extract FTP-DATA payloads and search for CTF{...} strings.
+5. Correlate any access to id_rsa_backup with the later SSH public-key login for alice from 192.168.1.90.
+
+Preliminary interpretation to complete after reviewing outputs:
+- FTP response 230 confirms successful authentication as alice.
+- A RETR command followed by FTP-DATA content indicates file transfer.
+- If flag2.txt is transferred and its payload contains CTF{...}, the payload is the candidate Flag 2.
+- Access to id_rsa_backup is relevant because auth.log later records SSH public-key authentication for alice from 192.168.1.90.
+
+No malware was executed during this phase.

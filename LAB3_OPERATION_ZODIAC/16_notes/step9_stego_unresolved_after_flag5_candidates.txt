@@ -1,0 +1,29 @@
+STEP 9J-SKIP - Steganography Still Unresolved After Flag 5 Candidates
+
+Context:
+The image ransome.jpg was already confirmed to contain an embedded steghide payload:
+- embedded file: flag_steghide.txt
+- encrypted: rijndael-128, cbc
+- compressed: yes
+
+Previous passphrase attempts:
+1. OSINT-derived candidates from Zero-Day-Zodiac profile data.
+2. GitHub-derived candidates from Zodiac-Project.
+3. Malware-derived candidates from XOR key-material analysis.
+4. Flag-5-derived candidates based on the inferred malware reverse-engineering flag.
+
+Current result:
+No successful steghide extraction was obtained from the tested candidate sets.
+
+Interpretation:
+The steganographic payload is confirmed, but the correct passphrase has not been identified.
+The item remains unresolved/open.
+
+Decision:
+Do not register a steganography flag.
+Do not perform blind brute force.
+Continue with final timeline and report preparation, while documenting stego as an unresolved artefact.
+
+Safety:
+No malware was executed.
+No login/contact/interaction with external profiles was performed beyond passive OSINT.

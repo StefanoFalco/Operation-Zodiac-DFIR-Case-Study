@@ -1,0 +1,1 @@
+97a9710d34572d3a658290a359a6c11e3177e13bc2fef3f82fb9a50cdbcce574  /mnt/host_work/LAB3_OPERATION_ZODIAC/10_osint/passphrase_testing/passphrase_candidates_round2.txt

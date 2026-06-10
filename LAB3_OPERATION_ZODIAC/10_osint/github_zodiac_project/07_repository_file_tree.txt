@@ -1,0 +1,6 @@
+/home/caine/LAB3_OSINT_REPOS/Zodiac-Project/assets/css/theme.css
+/home/caine/LAB3_OSINT_REPOS/Zodiac-Project/assets/js/auth-core.js
+/home/caine/LAB3_OSINT_REPOS/Zodiac-Project/assets/js/system-data.js
+/home/caine/LAB3_OSINT_REPOS/Zodiac-Project/index.html
+/home/caine/LAB3_OSINT_REPOS/Zodiac-Project/portal.html
+/home/caine/LAB3_OSINT_REPOS/Zodiac-Project/README.md
